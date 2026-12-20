@@ -1,0 +1,2992 @@
+{
+  "textures": [
+    {
+      "name": "F1_Alterra_FloorHex_01_AO",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_BaseColor",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": true,
+      "vt": false
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Metallic",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Normal_GL",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Roughness",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "T_Alfa_Original_BulkheadCeramic_BCM_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": true,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_BulkheadCeramic_PackedNRH_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_BulkheadCeramic_PackedOAES_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_CurvedPanelCeramic_BCM_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": true,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_CurvedPanelCeramic_PackedNRH_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_CurvedPanelCeramic_PackedOAES_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_BCM",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": true,
+      "vt": false
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_BCM_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": true,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_PackedNRH",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_PackedNRH_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_PackedOAES",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_PackedOAES_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_BCM",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": true,
+      "vt": false
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_BCM_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": true,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_PackedNRH",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_PackedNRH_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": true
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_PackedOAES",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_PackedOAES_VT",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": true
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_AO",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_BaseColor",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": true,
+      "vt": false
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_Metallic",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "W3_Alterra_Trimsheet_01_Base_Normal_GL",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    },
+    {
+      "name": "W3_Alterra_Trimsheet_01_Roughness",
+      "size": [
+        512,
+        512
+      ],
+      "srgb": false,
+      "vt": false
+    }
+  ],
+  "metadata": [
+    {
+      "asset": "Alfa_BaseHull",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Alfa_TorpedoTubes",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_InteriorReceiver",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_OuterShellReceiver",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_CommandChair",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Helm_LiftPlatform",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Bridge_SubConsole",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Helm_Console",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Helm_LiftFixedBase",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Helm_LiftIntermediateStage",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Helm_LiftMovingDeck",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_AnodizedAlum_002",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_BrushedTungsten_002",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_DarkTitanium_002",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_Deck_AntiSlip_001",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_InspectionGlass_Clear",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_RubberBumper_002",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_SafetyAmber_002",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_SN2_CeramicWhite_001",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Comp1L_Stencils",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Airlock_Bow",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Airlock_Bow_Bow_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Airlock_Bow_Frame",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Diag_HoloTable",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_ExtCam_Terminal",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_FireSuppress_Unit",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_LifeSupport_O2",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Paint_Terminal",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_WallLadder",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_AcousticRelayBuoy_Projectile",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_HeavyTorpedo_Projectile",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Revolver_Rack",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Breech",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_AcousticRelayBuoy",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Ammo_Terminal",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_HeavyTorpedo",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Torpedo_Walkway",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp3_AI_ServerRack",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Airlock_Sail",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Airlock_Sail_Hatch_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Custom_Fabricator",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_DNA_CryoBay",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Upgrade_Console8",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_VLS_DecoyBank",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_LargeScanner_Table",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_WallLadder_Comp3",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_CargoLocker_Unit",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_KUKA_Arm6Axis",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Logistics_ChuteIn",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Logistics_Gantry",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Logistics_MasterTerm",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_WallLadder_04",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Reactor_AftConsole",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Reactor_Catwalk",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Reactor_FrustumMount",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Reactor_SphereCore",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_Dock_ClampArms",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_Dock_Umbilical",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_Thruster_PumpJets",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_BuildConsole",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_ModuleRack",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_PumpGrates",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_Walkway",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_WetWell",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_WetWell_Dog_01",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_WetWell_Dog_02",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_WetWell_Dog_03",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_WetWell_Dog_04",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_WetWell_Dog_05",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_WetWell_Port_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "Comp6_DryDock_WetWell_Starboard_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_ExtCam_Pod",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Exterior_Chute",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Cylinder",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Rod",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Cylinder",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Rod",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Cylinder",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Rod",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Cylinder",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Rod",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Ext_Floodlights",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_BeadBlastedAlloy",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_DarkTitanium",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D08_LOCKDOWN",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D08_OPEN",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D08_SEALED",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D16_LOCKDOWN",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D16_OPEN",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D16_SEALED",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D40_LOCKDOWN",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D40_OPEN",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D40_SEALED",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D48_LOCKDOWN",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D48_OPEN",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_D48_SEALED",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_Door_Keypad",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_PowderCoatedTitanium",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_RubberBumper",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_SafetyAmber",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_SN2_CeramicWhite",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Common_SN2_SlatePolymer",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door_Frame",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door_X0814_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door_X1614_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door_X4014_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door_X4814_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Alarm_Beacon",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_BuildZone_PowerRail",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Light_MainStrip",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Reactor_HeatLoop",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Signage_Bilingual",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Bay_CraneGantry",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Dock_GuideProjector",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_BeadBlastedDarkTi_001",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_BowLock_Locked",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_BowLock_Unlocked",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_CeramicPolymer_White",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_EmissiveAmber_005",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_EmissiveWhite_007",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_EPDM_Rubber_001",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_IsotropicSatinAlloy",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_MarinePolymer_Slate_001",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_P0_DoorKeypad",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_PowderCoatTitanium_001",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_ProposalB_AnechoicElastomer",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "M_Alfa_SafetyAmber_009",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Bow_AirlockOuterHatch",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Bow_AirlockOuterHatch_AirlockOuterHatch_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Bow_AirlockOuterHatch_Frame",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Sail_AccessLadder",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Sail_AccessLadder_Lower",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Sail_AccessLadder_Upper",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Sail_OptronicsMast",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door_D24",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door_D24_D24_Leaf",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SK_Alfa_Watertight_Door_D24_Frame",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_DryDock_FloodStatusLens",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Emergency_FireExtinguisher",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Emergency_O2Breather",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Hull_BallastLouver",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Hull_Nameplate",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Hull_SacrificialAnode",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_HVAC_Diffuser",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_InspectGlass_Round",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_InspectGlass_Round_Overhead",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Interior_Ceiling_Soffit",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Interior_WallPanel_Curved",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Keel_BatteryArray",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_LadderDeckRing",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Overhead_CableRack",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Overhead_CableRack_EndCap",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Reactor_RadMonitor",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_Sail_DiverHoldSet",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "SM_Alfa_QA_RearPIP_X257",
+      "removed": true,
+      "source_count": 1
+    },
+    {
+      "asset": "bulkhead_stripe_albedo",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "bulkhead_stripe_ao",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "bulkhead_stripe_normal",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "bulkhead_stripe_roughness",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "ceiling_perf_albedo",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "ceiling_perf_ao",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "ceiling_perf_normal",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "ceiling_perf_roughness",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "crane_max_load_12t",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "extinguisher_gauge",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "extinguisher_label",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "F1_Alterra_FloorHex_01_AO",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "F1_Alterra_FloorHex_01_BaseColor",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "F1_Alterra_FloorHex_01_Metallic",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "F1_Alterra_FloorHex_01_Normal_GL",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "F1_Alterra_FloorHex_01_Roughness",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "nameplate_alfa705",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "rad_btn_cal",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "rad_btn_mute",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "rad_btn_test",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "rad_mode_plate",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "rad_monitor_ui",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_AI_Header_Stencil",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_AI_Keycaps",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_AI_Pressure_Gauge",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_AI_Service_Stencils",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_AI_Terminal_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_AmmoKeys",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_AmmoTerminal_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Bridge_LeftUI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Bridge_RightUI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Bridge_WingSonar",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Bridge_WingWeapons",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Comp1_AR_Panoramic",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Comp5_Console_UI_RecoveredSlate",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Comp5_Gauge_Dial_RecoveredSlate",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_InspectGlass_Etch",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_AcousticCeiling_BCM",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_AcousticCeiling_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_AcousticCeiling_PackedNRH",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_AcousticCeiling_PackedNRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_AcousticCeiling_PackedOAES",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_AcousticCeiling_PackedOAES_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_BatteryCap_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_BatteryCap_NRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_BatteryPaint_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_BatteryPaint_NRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_BulkheadCeramic_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_BulkheadCeramic_PackedNRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_BulkheadCeramic_PackedOAES_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_CurvedPanelCeramic_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_CurvedPanelCeramic_PackedNRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_CurvedPanelCeramic_PackedOAES_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_FloorHex_BCM",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_FloorHex_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_FloorHex_PackedNRH",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_FloorHex_PackedNRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_FloorHex_PackedOAES",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_FloorHex_PackedOAES_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_KickPlate_BCM",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_KickPlate_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_KickPlate_PackedNRH",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_KickPlate_PackedNRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_KickPlate_PackedOAES",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_KickPlate_PackedOAES_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_KUKAStencil_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_KUKAStencil_NRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_MainWall_BCM",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_MainWall_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_MainWall_PackedNRH",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_MainWall_PackedNRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_MainWall_PackedOAES",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_MainWall_PackedOAES_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_Seat_BCM",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_Seat_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_Seat_NRH",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_Seat_NRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_Seat_QA_FlatNRH",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Original_Seat_QA_FlatNRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_OuterAnechoic_Atlas_BCM_Bronze_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_OuterAnechoic_Atlas_BCM_Teal_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_OuterAnechoic_Atlas_BCM_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_OuterAnechoic_Atlas_PackedNRH_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_OuterAnechoic_Atlas_PackedOAES_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_OuterAnechoic_AtlasRGB_VT",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_OverheadPipe_Stencils",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_P0_DoorD24_Keypad",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_P2_O2Breather_Header",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Seat_MicroGrain",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_SubnauticaBattery_Wrap",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Alfa_Torpedo_Wrap",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Common_Door_Keypad_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Common_LBE_Caution_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Common_PowerRail_Trim_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Common_Signage_Bilingual_AAA_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp1L_DiagTable_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp1L_ExtCam_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp1L_KeyLegends",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp1L_Paint_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp1L_Stencils_Gauges",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp3_ButtonLegends",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp3_DNA_Cryo_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp3_Fabricator_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp3_Sail_VLS_Stencils",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp3_Scanner_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp3_Upgrade8_UI",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp4_BayIndex_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp4_Chute_Stencils_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp4_GantryStations_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp4_KUKA_Stencils_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp4_Locker_Atlas_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp4_MasterTerm_Keycaps_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp4_MasterTerm_UI_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp4_MasterTerm_UI_E",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp5_Console_Legends_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp5_Console_UI_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp5_Console_UI_E",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp5_Gauge_Dial_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp5_Gauge_Dial_E",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp5_Reactor_Stencils_BC",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_BuildConsole_Left",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_BuildConsole_Right",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_ClampArm_Stencils",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_ConsoleKeys",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_DoorDecal",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_PressureGauge",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_PumpJet_GimbalIndex",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_PumpJet_Stencils",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_Umbilical_Stencils",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Comp6_WetFloor_Roughness",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "T_Ext_Stencils_Atlas",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "W1_Alterra_BasePlastic_01_AO",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "W1_Alterra_BasePlastic_01_BaseColor",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "W1_Alterra_BasePlastic_01_Metallic",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "W3_Alterra_Trimsheet_01_Base_Normal_GL",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "W3_Alterra_Trimsheet_01_Roughness",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "wall_ceramic_albedo",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "wall_ceramic_ao",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "wall_ceramic_normal",
+      "removed": false,
+      "source_count": 1
+    },
+    {
+      "asset": "wall_ceramic_roughness",
+      "removed": false,
+      "source_count": 1
+    }
+  ],
+  "assets": [
+    {
+      "name": "BP_Alfa705_Submarine",
+      "class": "Blueprint"
+    },
+    {
+      "name": "L_Alfa705_Staging",
+      "class": "World"
+    },
+    {
+      "name": "M_Alfa_BatteryCapLit",
+      "class": "Material"
+    },
+    {
+      "name": "M_Alfa_BatteryShellLit",
+      "class": "Material"
+    },
+    {
+      "name": "Alfa_BaseHull",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Alfa_TorpedoTubes",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_InteriorReceiver",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_OuterShellReceiver",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_CommandChair",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Helm_LiftPlatform",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Bridge_SubConsole",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Helm_Console",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Helm_LiftFixedBase",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Helm_LiftIntermediateStage",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Helm_LiftMovingDeck",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "M_Alfa_AnodizedAlum_002",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_BrushedTungsten_002",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_DarkTitanium_002",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_Deck_AntiSlip_001",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_InspectionGlass_Clear",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_RubberBumper_002",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_SafetyAmber_002",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_SN2_CeramicWhite_001",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Comp1L_Stencils",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "SK_Alfa_Airlock_Bow",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Airlock_Bow_Bow_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Airlock_Bow_Frame",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Diag_HoloTable",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_ExtCam_Terminal",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_FireSuppress_Unit",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_LifeSupport_O2",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Paint_Terminal",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_WallLadder",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_AcousticRelayBuoy_Projectile",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_HeavyTorpedo_Projectile",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Revolver_Rack",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Breech",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_AcousticRelayBuoy",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Ammo_Terminal",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_HeavyTorpedo",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Torpedo_Walkway",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp3_AI_ServerRack",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Airlock_Sail",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Airlock_Sail_Hatch_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Custom_Fabricator",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_DNA_CryoBay",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Upgrade_Console8",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_VLS_DecoyBank",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_LargeScanner_Table",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_WallLadder_Comp3",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_CargoLocker_Unit",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_KUKA_Arm6Axis",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Logistics_ChuteIn",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Logistics_Gantry",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Logistics_MasterTerm",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_WallLadder_04",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Reactor_AftConsole",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Reactor_Catwalk",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Reactor_FrustumMount",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Reactor_SphereCore",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_Dock_ClampArms",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_Dock_Umbilical",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_Thruster_PumpJets",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_BuildConsole",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_ModuleRack",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_PumpGrates",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_Walkway",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_WetWell",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_WetWell_Dog_01",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_WetWell_Dog_02",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_WetWell_Dog_03",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_WetWell_Dog_04",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_WetWell_Dog_05",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_WetWell_Port_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "Comp6_DryDock_WetWell_Starboard_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_ExtCam_Pod",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Exterior_Chute",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Cylinder",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Rod",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Cylinder",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Rod",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Cylinder",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Rod",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Cylinder",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Rod",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Ext_Floodlights",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "M_Common_BeadBlastedAlloy",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_DarkTitanium",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D08_LOCKDOWN",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D08_OPEN",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D08_SEALED",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D16_LOCKDOWN",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D16_OPEN",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D16_SEALED",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D40_LOCKDOWN",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D40_OPEN",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D40_SEALED",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D48_LOCKDOWN",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D48_OPEN",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_D48_SEALED",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_Door_Keypad",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_PowderCoatedTitanium",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_RubberBumper",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_SafetyAmber",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_SN2_CeramicWhite",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Common_SN2_SlatePolymer",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door_Frame",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door_X0814_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door_X1614_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door_X4014_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door_X4814_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Alarm_Beacon",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_BuildZone_PowerRail",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Light_MainStrip",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Reactor_HeatLoop",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Signage_Bilingual",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Bay_CraneGantry",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Dock_GuideProjector",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "M_Alfa_BeadBlastedDarkTi_001",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_BowLock_Locked",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_BowLock_Unlocked",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_CeramicPolymer_White",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_EmissiveAmber_005",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_EmissiveWhite_007",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_EPDM_Rubber_001",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_IsotropicSatinAlloy",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_MarinePolymer_Slate_001",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_P0_DoorKeypad",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_PowderCoatTitanium_001",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_ProposalB_AnechoicElastomer",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "M_Alfa_SafetyAmber_009",
+      "class": "MaterialInstanceConstant"
+    },
+    {
+      "name": "SK_Alfa_Bow_AirlockOuterHatch",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Bow_AirlockOuterHatch_AirlockOuterHatch_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Bow_AirlockOuterHatch_Frame",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Sail_AccessLadder",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Sail_AccessLadder_Lower",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Sail_AccessLadder_Upper",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Sail_OptronicsMast",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door_D24",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door_D24_D24_Leaf",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SK_Alfa_Watertight_Door_D24_Frame",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_DryDock_FloodStatusLens",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Emergency_FireExtinguisher",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Emergency_O2Breather",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Hull_BallastLouver",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Hull_Nameplate",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Hull_SacrificialAnode",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_HVAC_Diffuser",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_InspectGlass_Round",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_InspectGlass_Round_Overhead",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Interior_Ceiling_Soffit",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Interior_WallPanel_Curved",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Keel_BatteryArray",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_LadderDeckRing",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Overhead_CableRack",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Overhead_CableRack_EndCap",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Reactor_RadMonitor",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "SM_Alfa_Sail_DiverHoldSet",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "PAL_AlfaSubMod",
+      "class": "PrimaryAssetLabel"
+    },
+    {
+      "name": "SM_Alfa_QA_RearPIP_X257",
+      "class": "StaticMesh"
+    },
+    {
+      "name": "bulkhead_stripe_albedo",
+      "class": "Texture2D"
+    },
+    {
+      "name": "bulkhead_stripe_ao",
+      "class": "Texture2D"
+    },
+    {
+      "name": "bulkhead_stripe_normal",
+      "class": "Texture2D"
+    },
+    {
+      "name": "bulkhead_stripe_roughness",
+      "class": "Texture2D"
+    },
+    {
+      "name": "ceiling_perf_albedo",
+      "class": "Texture2D"
+    },
+    {
+      "name": "ceiling_perf_ao",
+      "class": "Texture2D"
+    },
+    {
+      "name": "ceiling_perf_normal",
+      "class": "Texture2D"
+    },
+    {
+      "name": "ceiling_perf_roughness",
+      "class": "Texture2D"
+    },
+    {
+      "name": "crane_max_load_12t",
+      "class": "Texture2D"
+    },
+    {
+      "name": "extinguisher_gauge",
+      "class": "Texture2D"
+    },
+    {
+      "name": "extinguisher_label",
+      "class": "Texture2D"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_AO",
+      "class": "Texture2D"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_BaseColor",
+      "class": "Texture2D"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Metallic",
+      "class": "Texture2D"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Normal_GL",
+      "class": "Texture2D"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Roughness",
+      "class": "Texture2D"
+    },
+    {
+      "name": "nameplate_alfa705",
+      "class": "Texture2D"
+    },
+    {
+      "name": "rad_btn_cal",
+      "class": "Texture2D"
+    },
+    {
+      "name": "rad_btn_mute",
+      "class": "Texture2D"
+    },
+    {
+      "name": "rad_btn_test",
+      "class": "Texture2D"
+    },
+    {
+      "name": "rad_mode_plate",
+      "class": "Texture2D"
+    },
+    {
+      "name": "rad_monitor_ui",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_AI_Header_Stencil",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_AI_Keycaps",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_AI_Pressure_Gauge",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_AI_Service_Stencils",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_AI_Terminal_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_AmmoKeys",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_AmmoTerminal_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Bridge_LeftUI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Bridge_RightUI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Bridge_WingSonar",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Bridge_WingWeapons",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Comp1_AR_Panoramic",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Comp5_Console_UI_RecoveredSlate",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Comp5_Gauge_Dial_RecoveredSlate",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_InspectGlass_Etch",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_AcousticCeiling_BCM",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_AcousticCeiling_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_AcousticCeiling_PackedNRH",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_AcousticCeiling_PackedNRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_AcousticCeiling_PackedOAES",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_AcousticCeiling_PackedOAES_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_BatteryCap_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_BatteryCap_NRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_BatteryPaint_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_BatteryPaint_NRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_BulkheadCeramic_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_BulkheadCeramic_PackedNRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_BulkheadCeramic_PackedOAES_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_CurvedPanelCeramic_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_CurvedPanelCeramic_PackedNRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_CurvedPanelCeramic_PackedOAES_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_BCM",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_PackedNRH",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_PackedNRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_PackedOAES",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_FloorHex_PackedOAES_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_KickPlate_BCM",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_KickPlate_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_KickPlate_PackedNRH",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_KickPlate_PackedNRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_KickPlate_PackedOAES",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_KickPlate_PackedOAES_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_KUKAStencil_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_KUKAStencil_NRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_BCM",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_PackedNRH",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_PackedNRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_PackedOAES",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_MainWall_PackedOAES_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_Seat_BCM",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_Seat_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_Seat_NRH",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_Seat_NRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_Seat_QA_FlatNRH",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Original_Seat_QA_FlatNRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_OuterAnechoic_Atlas_BCM_Bronze_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_OuterAnechoic_Atlas_BCM_Teal_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_OuterAnechoic_Atlas_BCM_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_OuterAnechoic_Atlas_PackedNRH_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_OuterAnechoic_Atlas_PackedOAES_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_OuterAnechoic_AtlasRGB_VT",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_OverheadPipe_Stencils",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_P0_DoorD24_Keypad",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_P2_O2Breather_Header",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Seat_MicroGrain",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_SubnauticaBattery_Wrap",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Alfa_Torpedo_Wrap",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Common_Door_Keypad_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Common_LBE_Caution_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Common_PowerRail_Trim_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Common_Signage_Bilingual_AAA_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp1L_DiagTable_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp1L_ExtCam_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp1L_KeyLegends",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp1L_Paint_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp1L_Stencils_Gauges",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp3_ButtonLegends",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp3_DNA_Cryo_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp3_Fabricator_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp3_Sail_VLS_Stencils",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp3_Scanner_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp3_Upgrade8_UI",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp4_BayIndex_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp4_Chute_Stencils_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp4_GantryStations_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp4_KUKA_Stencils_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp4_Locker_Atlas_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp4_MasterTerm_Keycaps_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp4_MasterTerm_UI_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp4_MasterTerm_UI_E",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp5_Console_Legends_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp5_Console_UI_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp5_Console_UI_E",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp5_Gauge_Dial_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp5_Gauge_Dial_E",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp5_Reactor_Stencils_BC",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_BuildConsole_Left",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_BuildConsole_Right",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_ClampArm_Stencils",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_ConsoleKeys",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_DoorDecal",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_PressureGauge",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_PumpJet_GimbalIndex",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_PumpJet_Stencils",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_Umbilical_Stencils",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Comp6_WetFloor_Roughness",
+      "class": "Texture2D"
+    },
+    {
+      "name": "T_Ext_Stencils_Atlas",
+      "class": "Texture2D"
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_AO",
+      "class": "Texture2D"
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_BaseColor",
+      "class": "Texture2D"
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_Metallic",
+      "class": "Texture2D"
+    },
+    {
+      "name": "W3_Alterra_Trimsheet_01_Base_Normal_GL",
+      "class": "Texture2D"
+    },
+    {
+      "name": "W3_Alterra_Trimsheet_01_Roughness",
+      "class": "Texture2D"
+    },
+    {
+      "name": "wall_ceramic_albedo",
+      "class": "Texture2D"
+    },
+    {
+      "name": "wall_ceramic_ao",
+      "class": "Texture2D"
+    },
+    {
+      "name": "wall_ceramic_normal",
+      "class": "Texture2D"
+    },
+    {
+      "name": "wall_ceramic_roughness",
+      "class": "Texture2D"
+    }
+  ],
+  "external_game_dependencies": [],
+  "errors": [],
+  "blueprint": "BP_Alfa705_Submarine_C"
+}

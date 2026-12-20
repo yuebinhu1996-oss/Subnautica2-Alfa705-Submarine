@@ -1,0 +1,1424 @@
+{
+  "assets": [
+    {
+      "package": "Blueprints/BP_Alfa705_Submarine.uasset",
+      "sha256_before_sanitization": "3c464cd8a1a6f8641edf3cb7736cee4305d28d02055b8bb370523f54c54540d9",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Maps/L_Alfa705_Staging.umap",
+      "sha256_before_sanitization": "31125ebd6d4bfddc10f4cd966a06664c07b32bac2fbf8b9068225132ebbeb26c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Materials/M_Alfa_BatteryCapLit.uasset",
+      "sha256_before_sanitization": "8c00d81f2a446b1efe8f1cab3e0914c3f930c086a5b469ed0135b413c9400d71",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Materials/M_Alfa_BatteryShellLit.uasset",
+      "sha256_before_sanitization": "a74fddb30cfa0047e786733727fb77cfd96eb8e46b7ff57b4e1b5558e6e18c7b",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Meshes/00_BaseHull/Alfa_BaseHull.uasset",
+      "sha256_before_sanitization": "5d3f94cb144928492ae4bed81921fd1cbc621d39cc368a9da9d7055d30c0b33f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/00_BaseHull/Alfa_TorpedoTubes.uasset",
+      "sha256_before_sanitization": "05ff06ee4df79ed83c3737a59cdebd77756a055e0ffcb6c58124df83841c1a64",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/00_BaseHull/SM_Alfa_InteriorReceiver.uasset",
+      "sha256_before_sanitization": "e36dbc97169a5e68c5da3d3c1f363b6015c78ed6d26afa2068d9176c2b27fe96",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/00_BaseHull/SM_Alfa_OuterShellReceiver.uasset",
+      "sha256_before_sanitization": "187daa1ee0c8e62ecee079af23c66c56eaf00b8b0f7f937ac31f6c8b51c0c08d",
+      "lineage": "geometry_bulk_matches_but_export_metadata_unmatched"
+    },
+    {
+      "package": "Meshes/01_Comp1_Bridge/SK_Alfa_CommandChair.uasset",
+      "sha256_before_sanitization": "8acc539f4c089d8b59eab6b66097fc4ac7a13f75e40a008760c86ceb3feb009a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Bridge/SK_Alfa_Helm_LiftPlatform.uasset",
+      "sha256_before_sanitization": "7194dcaf435506c207b5a6a317083278f9a2b778b888518b433a34fcb3f5309f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Bridge/SM_Alfa_Bridge_SubConsole.uasset",
+      "sha256_before_sanitization": "446efedfd11f1589a19d331835fdc596bfee19394f251b58d9c1b3f6cf4db4e1",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Bridge/SM_Alfa_Helm_Console.uasset",
+      "sha256_before_sanitization": "b55c231d712e61fda7a72875150051b2c9bd930160b1133aa19b1d3ec23c7a02",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Bridge/SM_Alfa_Helm_LiftFixedBase.uasset",
+      "sha256_before_sanitization": "bd1f3f43742c2f80369187501b7dd91e2c2bfb727df717c86719d00b351938ed",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Bridge/SM_Alfa_Helm_LiftIntermediateStage.uasset",
+      "sha256_before_sanitization": "2d44e63f890e58a6f7d324215bd1a64ab183364411958544271133c18be69d6c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Bridge/SM_Alfa_Helm_LiftMovingDeck.uasset",
+      "sha256_before_sanitization": "7a1cecfa65e9fdf4de20afd646a335d396162fc2715272ed6d5b2ea9f39e78d4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Alfa_AnodizedAlum_002.uasset",
+      "sha256_before_sanitization": "a7bcc4a959f3b24f8091dea3b6ce0c6d2110cb5e6d9e52e9d0b026a6514dcc59",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Alfa_BrushedTungsten_002.uasset",
+      "sha256_before_sanitization": "0f73b88e7b0b9ee8a7bb02293fb63724c024b0dccc182548d4f7a53f45cec2c4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Alfa_DarkTitanium_002.uasset",
+      "sha256_before_sanitization": "8a2c13133a3de41f4167c9196dc644decc54b2b5cec720bae540b0ea6f16b393",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Alfa_Deck_AntiSlip_001.uasset",
+      "sha256_before_sanitization": "1efe58d9abf13d826017bd1cbf9aa816ba13b8271d12d8040b0fa26e7ce94705",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Alfa_InspectionGlass_Clear.uasset",
+      "sha256_before_sanitization": "d62f88bbc384c2a812ecfc7d347c680859ec64b53202ee947c5760e91acc5656",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Alfa_RubberBumper_002.uasset",
+      "sha256_before_sanitization": "3f75b2ed9500f4dae4dda4c3b89aebf261bc9421ff3d53b80604b3dad255100f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Alfa_SN2_CeramicWhite_001.uasset",
+      "sha256_before_sanitization": "354a18e1020373e444481c46c1a049f17137b5a9afd524e259a0c28f9f4618e7",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Alfa_SafetyAmber_002.uasset",
+      "sha256_before_sanitization": "3898b3bef9f2d2157f648582545690ab5d3e5b21cbd0fcaf127a2acc0d36dbf4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/M_Comp1L_Stencils.uasset",
+      "sha256_before_sanitization": "5e27c2c49c58dcf2e70ee9c15cdd2c475e2dda15c10a2e06cfc3f33746c05956",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SK_Alfa_Airlock_Bow.uasset",
+      "sha256_before_sanitization": "c36cd7a76ae1410c75155035b21ded559d49456f891f32c1607f36de19283b7f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SK_Alfa_Airlock_Bow_Bow_Leaf.uasset",
+      "sha256_before_sanitization": "bb0a3cdb3d2fafb5e8f6742864842019b03f8685db14cc92e10b30e4f75d651b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SK_Alfa_Airlock_Bow_Frame.uasset",
+      "sha256_before_sanitization": "355e37646e7b81a1bc7d84a53ce039417a7a4f36ae583f737ee118b77836bc2a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SM_Alfa_Diag_HoloTable.uasset",
+      "sha256_before_sanitization": "9ff8eda12793c22942440645671df5aac9d7eb391a599211fec212ab6cb99e10",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SM_Alfa_ExtCam_Terminal.uasset",
+      "sha256_before_sanitization": "d50f571b04962d4cb578287922e2797297cf6982135dde23521bf174de430fac",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SM_Alfa_FireSuppress_Unit.uasset",
+      "sha256_before_sanitization": "46f5da0a4b4feea710406b2fc22136609131b1db57f854bba63ca5e9298baa21",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SM_Alfa_LifeSupport_O2.uasset",
+      "sha256_before_sanitization": "e0f1cff127bc4e9cef987c1c45b007f7337ad91f68ef7840819a2e19448b0bbc",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SM_Alfa_Paint_Terminal.uasset",
+      "sha256_before_sanitization": "e0c49f1185b4a98fab79669ef2879b6110787663b2082f9ad57a1a40640f354a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/01_Comp1_Lower/SM_Alfa_WallLadder.uasset",
+      "sha256_before_sanitization": "88c87cec201120041b28669f1bd5bfd89d6450306d201a604902811a89ede1f9",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/02_Comp2_Torpedo/Projectiles/SM_Alfa_AcousticRelayBuoy_Projectile.uasset",
+      "sha256_before_sanitization": "e3650032c76ec01a3e33560c8ce558028e690dfd80f353ee41a7d75e09abae6e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/02_Comp2_Torpedo/Projectiles/SM_Alfa_HeavyTorpedo_Projectile.uasset",
+      "sha256_before_sanitization": "5c15e342a64210e33d56b6e902083377589a1c69515c4ad882649771ebff508c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/02_Comp2_Torpedo/SK_Alfa_Revolver_Rack.uasset",
+      "sha256_before_sanitization": "027b665a2c52711651ad89e24603c43ac5bde8aab398d76a4edef06e4bb43f8b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/02_Comp2_Torpedo/SK_Alfa_Torpedo_Breech.uasset",
+      "sha256_before_sanitization": "b4e6d6a64a54335d29acc8731b20a089ddcd14ece1f46aff3109eb243edf2406",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/02_Comp2_Torpedo/SM_Alfa_AcousticRelayBuoy.uasset",
+      "sha256_before_sanitization": "3f380125cf3b020637c721cb5c0a299955e8d3f7e182ebddbaa3ee71b2592041",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/02_Comp2_Torpedo/SM_Alfa_Ammo_Terminal.uasset",
+      "sha256_before_sanitization": "6ba8c832483b44ceedad8abfb7472c164ddae9bfa9a6b8cf652251e83444f8f7",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/02_Comp2_Torpedo/SM_Alfa_HeavyTorpedo.uasset",
+      "sha256_before_sanitization": "09288f12efbf2cc28410094e2e7dbd8a521c4a58cacce4a28733dffb5ccfe002",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/02_Comp2_Torpedo/SM_Alfa_Torpedo_Walkway.uasset",
+      "sha256_before_sanitization": "ea3379e4ab294bdc15677473a21c8b36b8aab1d4b063df35f4615d6322c4df81",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_AIServer/Comp3_AI_ServerRack.uasset",
+      "sha256_before_sanitization": "28dc5eb27c64febc4da026f232346594a445f0b8353fe7aab45b749efc55fadd",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_Tactical/SK_Alfa_Airlock_Sail.uasset",
+      "sha256_before_sanitization": "77f53901b5564615fca8a9e92957373e9e6e7a6d85dbbad72a24cafe742186be",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_Tactical/SK_Alfa_Airlock_Sail_Hatch_Leaf.uasset",
+      "sha256_before_sanitization": "c821380dcf836a2b2aa91052ad9e03c60d861861ecc8370d27a433ec5759aca7",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_Tactical/SK_Alfa_Custom_Fabricator.uasset",
+      "sha256_before_sanitization": "c4ccfc3958154bf1c1842375ba2f5407b65d6b6adec6404f0d48e3e3116a2d9d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_Tactical/SK_Alfa_DNA_CryoBay.uasset",
+      "sha256_before_sanitization": "a97473c9fa10b99ef8fb5a842df7262c325412fd9b4a91cc8daa7fa72245a4c3",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_Tactical/SK_Alfa_Upgrade_Console8.uasset",
+      "sha256_before_sanitization": "fa6b261ccb13c5deeff68d8e34374d1d78468f664e4415dd73d2d19753c3d5be",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_Tactical/SK_Alfa_VLS_DecoyBank.uasset",
+      "sha256_before_sanitization": "81cfd1ca50950a42ff73ee68995a3dc8aa4df3f233ac2107d1d24a0feac1f7a2",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_Tactical/SM_Alfa_LargeScanner_Table.uasset",
+      "sha256_before_sanitization": "476788fe2a37bddcb5da0ff0e23f899116d49dd7d6a72ec453da59377bace7ee",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/03_Comp3_Tactical/SM_Alfa_WallLadder_Comp3.uasset",
+      "sha256_before_sanitization": "d494f8527f12fe713f5f5ac8ec8de2b113cbe09b35fe0fd0e76a1793d7a1b1a2",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/04_Comp4_Logistics/SK_Alfa_CargoLocker_Unit.uasset",
+      "sha256_before_sanitization": "ca9b3e0eda3f87b9df970ac5cc1c4b4c4259bf9f6f8b6872f85547446eb3271c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/04_Comp4_Logistics/SK_Alfa_KUKA_Arm6Axis.uasset",
+      "sha256_before_sanitization": "0548dceb4e9c1529a092cd40ef12ee1b484e9c128e8a107fcc325eb21c301530",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/04_Comp4_Logistics/SK_Alfa_Logistics_ChuteIn.uasset",
+      "sha256_before_sanitization": "eb09ea86fb95ce230b3a0d9657bc9d1f941d8f70d4ae3bbc67f5c394f4b892b5",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/04_Comp4_Logistics/SM_Alfa_Logistics_Gantry.uasset",
+      "sha256_before_sanitization": "518274117bff207fcf758cc6b0fc404ad2edd7efed427d9ce74b900250a7bfe5",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/04_Comp4_Logistics/SM_Alfa_Logistics_MasterTerm.uasset",
+      "sha256_before_sanitization": "2aabaa93dd29aeeff8de15e247c5ad75e488ed9a3b436257ca2daa2d0b454278",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/04_Comp4_Logistics/SM_Alfa_WallLadder_04.uasset",
+      "sha256_before_sanitization": "6c430bba6934fc1d524e3faa9bfd24441b970859e19bb426bf0e39ac720e3965",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/05_Comp5_Reactor/SM_Alfa_Reactor_AftConsole.uasset",
+      "sha256_before_sanitization": "1492a1e77f97702db1e1612f2579317e81bf312de419390ea8a83f6f7f42c857",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/05_Comp5_Reactor/SM_Alfa_Reactor_Catwalk.uasset",
+      "sha256_before_sanitization": "6d62ccacdd9bd4495562e891f5537160d295192158aa0b9afd19d9a229b87a27",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/05_Comp5_Reactor/SM_Alfa_Reactor_FrustumMount.uasset",
+      "sha256_before_sanitization": "461616d2ddd1a9330973af59f9d1578b2d376e78b874790a90954374a769837f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/05_Comp5_Reactor/SM_Alfa_Reactor_SphereCore.uasset",
+      "sha256_before_sanitization": "87f4be613c8fadb66b3eb9c4212fec86dde5cd2b542553ca3cfab1d0e2aa2c76",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_ArmsPropulsion/Comp6_Dock_ClampArms.uasset",
+      "sha256_before_sanitization": "0877522f96b5751b9ffde697d1eff740fda8c8ff65a653a59445322ca0003229",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_ArmsPropulsion/Comp6_Dock_Umbilical.uasset",
+      "sha256_before_sanitization": "c88ee407a85a556e5f22bd09da1eb9baa626aad813ba5c0cfcd09936812915b1",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_ArmsPropulsion/Comp6_Thruster_PumpJets.uasset",
+      "sha256_before_sanitization": "c505797410ba5da25b196b76a8da4c23e32b129e7c61d0719cbdc9fc33f9ab60",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_BuildConsole.uasset",
+      "sha256_before_sanitization": "74dfafd469748b0cfd2e956c43ffe8785a18290beeb3f2739c7a59cb95d85762",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_ModuleRack.uasset",
+      "sha256_before_sanitization": "8499e34daefc6542b5bd5c322f8d671918ad9c7c80eeb088d1a69fecf0c8f2cf",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_PumpGrates.uasset",
+      "sha256_before_sanitization": "699da9e6bf7329570747dbd22c7730f030bd5d35ba9a03cb17be93e6fb55310c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_Walkway.uasset",
+      "sha256_before_sanitization": "5d466f852e4fa066611c0efcc1e6b1f0750cd0ec5108de4f0f3fc6c8c5802cca",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_WetWell.uasset",
+      "sha256_before_sanitization": "121a0ff2064eb784bd803e73c8abc6b22f363b584b23ce62193b6998286410a4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_WetWell_Dog_01.uasset",
+      "sha256_before_sanitization": "ed9d11787f4fc219df99461774d52d9530b648b535b476ec0a7d8ba755a64019",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_WetWell_Dog_02.uasset",
+      "sha256_before_sanitization": "e5582e3459c3923c73000c41c7dddca697626a6e15527a589808264d40cc1fcc",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_WetWell_Dog_03.uasset",
+      "sha256_before_sanitization": "036f702bf56e3f92db36e8015cf465a7ba4e1325e2fbc4827cc724589c0c46eb",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_WetWell_Dog_04.uasset",
+      "sha256_before_sanitization": "1348d8c404ef45b3875f89198a7547b67a30aa5737807cd1d2162bfb77941723",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_WetWell_Dog_05.uasset",
+      "sha256_before_sanitization": "41ac2eaf538faa7535c5d115eeb5a7b3cc901deff08067df80021cbdceab9b8d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_WetWell_Port_Leaf.uasset",
+      "sha256_before_sanitization": "4f1dfd74fd5e3c80f45467ef34fbd1bb8c60750030aa472dc7e9e9b7e12ec60e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/06_Comp6_DryDock/Comp6_DryDock_WetWell_Starboard_Leaf.uasset",
+      "sha256_before_sanitization": "942413d6d4f7dfaa8e6cca3eb6196c6cb52eef2e2c2e737ae6cda1c3b2e2e051",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_ExtCam_Pod.uasset",
+      "sha256_before_sanitization": "602c7fb49567d9fa712fc2a502140a5696f341549d33dc3434b581b9e20b8d4a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Exterior_Chute.uasset",
+      "sha256_before_sanitization": "01c0708c883c931354d57c3671258b3c31c0915d3b819509972c1f6e37a2c509",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors.uasset",
+      "sha256_before_sanitization": "33c406449cd7f65ea27b8a8c113762db40065068d5251a874b98e2f3fbf0b90e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Cylinder.uasset",
+      "sha256_before_sanitization": "eff962d4a2e30af58c55a4d4c78dd53901584c8824445ce96c3c9de50886b6f5",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Leaf.uasset",
+      "sha256_before_sanitization": "6e4c93cf8244d198f303f1664e4d700c6345703657ce0a4adb9dc8aa12f09df5",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT01_Upper_Port_Rod.uasset",
+      "sha256_before_sanitization": "12f005e25ba8979dbccde97958c512fd70f7fad98800acaf96b2768616e01a9a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Cylinder.uasset",
+      "sha256_before_sanitization": "e83a9be3e9648e31435f0831cae6282b85b0fc5d5fe9a45bdea6dd0261566f4b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Leaf.uasset",
+      "sha256_before_sanitization": "a763775cdb809222ea8417132dce5801760f7b7ee6c1ab126f9913e50bcfb57c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT02_Lower_Port_Rod.uasset",
+      "sha256_before_sanitization": "273c0cf70ccd9eef2ad2e3ac2873279632ddeaa7289ae1476c1cba64a0947d2d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Cylinder.uasset",
+      "sha256_before_sanitization": "7c7fb6fffc5b3ba0434cc8b1bb8e72514be12b7f0f9e6d0fdea98680caf2317d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Leaf.uasset",
+      "sha256_before_sanitization": "86444b0e6ddc645d429a2542f3b5abafdc14ba2ec9dc1c72eed9005eed6c9664",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT03_Upper_Stbd_Rod.uasset",
+      "sha256_before_sanitization": "ea86c895118a419e4013f932b14ac6334f389d7c2132cdce87397c7f93ece6f4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Cylinder.uasset",
+      "sha256_before_sanitization": "c5b0b87f66f91b7957d5332aef7c7198beaf4ec419d1c996b77b72ac210c7800",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Leaf.uasset",
+      "sha256_before_sanitization": "87b74b6000dcc680b27988d553cce972d40b8cd4976be77879d5a05845cc969d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SK_Alfa_Torpedo_Doors_TT04_Lower_Stbd_Rod.uasset",
+      "sha256_before_sanitization": "7dba203a57fe7995a933ef14fa28f4c9c915b072dd05d7a4c15f7b2991ec4d0d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/08_Exterior_Appendages/SM_Alfa_Ext_Floodlights.uasset",
+      "sha256_before_sanitization": "a182ad2d699c5d4bf9fdde05267aa71fd9a449a48f00509d44112cee88e79faf",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_BeadBlastedAlloy.uasset",
+      "sha256_before_sanitization": "89e374c009b59ab22f49a1f66196761f5c3f02b7babfcb09957f6bbbe5446c1b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_DarkTitanium.uasset",
+      "sha256_before_sanitization": "87b6f25f6d1f506c3dbf9cc15a6e66d94a3b6ad79482ec2fc1bb94f2b3e54e28",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D08_LOCKDOWN.uasset",
+      "sha256_before_sanitization": "b29c33f7273ead9245bc61cfddb800fb9ded63a4f04a71d1cf89ee7650860296",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D08_OPEN.uasset",
+      "sha256_before_sanitization": "c7d6e06992c1c3b76932a995a3f969e60ccf9d66da9cb26c28ab7810b8710671",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D08_SEALED.uasset",
+      "sha256_before_sanitization": "4275c1c38f6c0d187a36e42c14427e338ae0dff51ebf44f48cc3b543e2c1b7c4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D16_LOCKDOWN.uasset",
+      "sha256_before_sanitization": "1fe74374df7ed9e440593e53c62277730ce65de20db46364ebbd0ce57d95717b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D16_OPEN.uasset",
+      "sha256_before_sanitization": "1469b3e8539741ee3ba4e655a3710821e457ec757a5a0dc2fee81ba1afcbc33a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D16_SEALED.uasset",
+      "sha256_before_sanitization": "f904ea4c6224e6a2985b311a8cef08ba29bd12e4a80d7d0617cc7e7e866b50dd",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D40_LOCKDOWN.uasset",
+      "sha256_before_sanitization": "5ef3d5a94d283a880b4011c585bb5d1d012b3df911dafeff6e266112ceb60550",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D40_OPEN.uasset",
+      "sha256_before_sanitization": "4cefef2a5a3f045aa3399cae3eb2cc80b003673287646594a2e12b5dbeb60389",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D40_SEALED.uasset",
+      "sha256_before_sanitization": "327766232a3d08b7ac25b0b4431d7051523756ea3a6e2fe83006772acaac7330",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D48_LOCKDOWN.uasset",
+      "sha256_before_sanitization": "d84ccfd1adb19b018c5cebbf9532d517d66021730c4c15c1f74605948f493004",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D48_OPEN.uasset",
+      "sha256_before_sanitization": "7366eb72337672d87bbf56c312677b0eac48b9aabbbd480cc11728d38be08a1a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_D48_SEALED.uasset",
+      "sha256_before_sanitization": "1d716c7335891c930a38cac495ccf0b7b0d37eabba975adc130d037ed66b93d6",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_Door_Keypad.uasset",
+      "sha256_before_sanitization": "45eb16c663d7f328fc867ad22d464a8e9b4006fc804c128ede31c780da7eef4b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_PowderCoatedTitanium.uasset",
+      "sha256_before_sanitization": "93c0602110d6da31c891158165f4b5eb2a46fcd22ad8fcd394e9b460d644f6d4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_RubberBumper.uasset",
+      "sha256_before_sanitization": "0b5dc2963bb3a65c98c917ee4cf5a4521ff333204cae96fb9104d40c7ddc4d9f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_SN2_CeramicWhite.uasset",
+      "sha256_before_sanitization": "be1f0ec41fe5f2c6c5003ca842bd8f8d9ba15c4bb9143f191ec084f64107d607",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_SN2_SlatePolymer.uasset",
+      "sha256_before_sanitization": "95ab1d1b52fa1a39db6d8d11c64147680485fc73778841be80f64bb8b8d2bc99",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/M_Common_SafetyAmber.uasset",
+      "sha256_before_sanitization": "8e06da8b8217e33c24b483096e84267a6670451759962d8c120921ade703c6ac",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SK_Alfa_Watertight_Door.uasset",
+      "sha256_before_sanitization": "65014eb8390ec15872df696d4f699c53b112ca64d4ce6cb8143ff73be74da0da",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SK_Alfa_Watertight_Door_Frame.uasset",
+      "sha256_before_sanitization": "9b7854134dcaad0f8b1e7bc738c9e6d4f06feff7612712db1d6caa37ddc2e232",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SK_Alfa_Watertight_Door_X0814_Leaf.uasset",
+      "sha256_before_sanitization": "49c842adef5360d3c7abca9b0d994ede24d3d21bca96c62ca86c59c76dd80138",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SK_Alfa_Watertight_Door_X1614_Leaf.uasset",
+      "sha256_before_sanitization": "e7498f24416d2ca5e59c2261f70341aa1e8b61eba7c49bc091ccbd29020cdd1c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SK_Alfa_Watertight_Door_X4014_Leaf.uasset",
+      "sha256_before_sanitization": "01174fa029326d77516452552f37d73c14f3ff24f75a90778da6073d0f42027a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SK_Alfa_Watertight_Door_X4814_Leaf.uasset",
+      "sha256_before_sanitization": "41743512e981469f116d2a08bb0b3e688bb75689317c98b5af4d662eafc5cc90",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SM_Alfa_Alarm_Beacon.uasset",
+      "sha256_before_sanitization": "6adf573a9febeaf5866480fe95b6eda6c6192acfed68fdfdf94adc51beb3630a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SM_Alfa_BuildZone_PowerRail.uasset",
+      "sha256_before_sanitization": "e056166549543b5c36493f0f6e304c92b84984e53174e41d83766e598ff7ee09",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SM_Alfa_Light_MainStrip.uasset",
+      "sha256_before_sanitization": "9cf413d22c3713345688809a5135a19024e6c44b121d8bdc214ab6f87799b1e5",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SM_Alfa_Reactor_HeatLoop.uasset",
+      "sha256_before_sanitization": "7562bd878972bf7273a6127c153d77686f3c757637de3b0d1dc188588f4042f2",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/09_Common_Interior/SM_Alfa_Signage_Bilingual.uasset",
+      "sha256_before_sanitization": "9a27a4aa66a5d6d4cf38765616a801de786559900d5836f66024132488889e1b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/10_Specialty_Props/SM_Alfa_Bay_CraneGantry.uasset",
+      "sha256_before_sanitization": "c0ff696df5aa916c2f75e69484e264046e9c4af95d4c6cdd579e50a6d226c4c4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/10_Specialty_Props/SM_Alfa_Dock_GuideProjector.uasset",
+      "sha256_before_sanitization": "48351143bc8da915f05d741901b4819f8a89617f10d1f40c2df40e70569634b4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_BeadBlastedDarkTi_001.uasset",
+      "sha256_before_sanitization": "63ebe0dec08220c85ee0556f19cfe8ba73eb6f80c2e7984271882614328d7deb",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_BowLock_Locked.uasset",
+      "sha256_before_sanitization": "ab2a8023f9a9ad2edf48b2bc5a2e0c7e8e3e93883d1ff35fbdd03094ca55fefb",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_BowLock_Unlocked.uasset",
+      "sha256_before_sanitization": "1a1d4da1006733347a49ad0097d69ab12fc88d3dcd203a9be87dc9086fef1903",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_CeramicPolymer_White.uasset",
+      "sha256_before_sanitization": "e75862bf5aefdce5ffcaa93f51274054e03c1867220c426519962464afdb60d8",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_EPDM_Rubber_001.uasset",
+      "sha256_before_sanitization": "8dcc585728bc73387c2e4ce4243a8d6e1c926390c16ecbf7a281e91ed3cb4b4a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_EmissiveAmber_005.uasset",
+      "sha256_before_sanitization": "9a9f26ef679dba5dc7f09540786cf6a4f234ad60600fde8ebd97c3f5e2b4abc9",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_EmissiveWhite_007.uasset",
+      "sha256_before_sanitization": "4122cf0e89157bb02fbf6a9d631deec1af70dc8eb9ba37863a92dec8540660f8",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_IsotropicSatinAlloy.uasset",
+      "sha256_before_sanitization": "9bfff1816cbfdecd8af1b110dd1c396b5288514ba70c5e45edb6d39076d45992",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_MarinePolymer_Slate_001.uasset",
+      "sha256_before_sanitization": "74064894e5a6193448c26653b95dc9089260f26ee1f7f9a0bc592ef7ff1ab723",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_P0_DoorKeypad.uasset",
+      "sha256_before_sanitization": "360516456eb8ecb35a5b0a62970407eb800bcaa23c623cffbbbed875139e6476",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_PowderCoatTitanium_001.uasset",
+      "sha256_before_sanitization": "e31a3787b4f8868a22cfbf7526501749369ac7d5a052aa85761c62f1fd18f834",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_ProposalB_AnechoicElastomer.uasset",
+      "sha256_before_sanitization": "a29684cb345203974c712bb84018be76671babb3b8e7140262780f4015a7e884",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/M_Alfa_SafetyAmber_009.uasset",
+      "sha256_before_sanitization": "8fd87f10e0bb301fe75c2acd63da7be7ffe3d0c0a0c1b0ab6a06451064298f92",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Bow_AirlockOuterHatch.uasset",
+      "sha256_before_sanitization": "09f5d480cc1264d3d98467b92c7f1c3bdc4d35953e226ae56a7f387d940609c3",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Bow_AirlockOuterHatch_AirlockOuterHatch_Leaf.uasset",
+      "sha256_before_sanitization": "d2d8d456e0050cdca4ef524f287091c8311276710159ab434189298da9ac76bb",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Bow_AirlockOuterHatch_Frame.uasset",
+      "sha256_before_sanitization": "4ce38630f6631eed868e4506ffd166c1e2a31e072b0b8d15a2e3159898ed4335",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Sail_AccessLadder.uasset",
+      "sha256_before_sanitization": "c48609d5cc69f7a8792010c5755e1d585e33b4a677416622981b38271e262575",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Sail_AccessLadder_Lower.uasset",
+      "sha256_before_sanitization": "3c0d9413eb1d7e25b84b4a8d9eaf4e593696c47c88a8e195c506c9074f97e584",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Sail_AccessLadder_Upper.uasset",
+      "sha256_before_sanitization": "e2abb84ec2755453f4dc90c8d86ed0fe7778791e86b6164b281cfd3d5b073dc1",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Sail_OptronicsMast.uasset",
+      "sha256_before_sanitization": "1e5724502d0aadcee439e1ed29480625755c34380b0f1c1bc4525321d2a86429",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Watertight_Door_D24.uasset",
+      "sha256_before_sanitization": "3e4741481dabbb9a62f97b8ca309c0d860a54c9751389757dd4fdd90e1875e06",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Watertight_Door_D24_D24_Leaf.uasset",
+      "sha256_before_sanitization": "9a4c05c9d673255b604a8a4247557395cbe0537e63e4fadbe4fb8b9499df9d71",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SK_Alfa_Watertight_Door_D24_Frame.uasset",
+      "sha256_before_sanitization": "048df4b53ebe3e070061b13ff6698bcd497182cbb68c30f8788b0c691d80cb0c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_DryDock_FloodStatusLens.uasset",
+      "sha256_before_sanitization": "d5c07cb1279aeb1ade3ac17398294176782d2cf20d1a08c7ecc04fad80568374",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Emergency_FireExtinguisher.uasset",
+      "sha256_before_sanitization": "7460652db8f3d7d7739f234aacc6f4bc9aa0fecd1fbb2fce22fe2bf2752f275b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Emergency_O2Breather.uasset",
+      "sha256_before_sanitization": "5827788c3ab39e42d5392c844b8c8694a4c1c6ab317f2af11083ba5020352485",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_HVAC_Diffuser.uasset",
+      "sha256_before_sanitization": "56247086d1759dd5af8773f0bfa19bc727bd1b6c646a763cc6637e114fd762be",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Hull_BallastLouver.uasset",
+      "sha256_before_sanitization": "c5b411bd9c4be040b83944449163fbe516ee3f42d1e4137a12a9ece0fe3fbe7f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Hull_Nameplate.uasset",
+      "sha256_before_sanitization": "d797b151e591f8b7f8d0cec1eed091d6bae330861b1cdf2aa5151b806588f7f2",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Hull_SacrificialAnode.uasset",
+      "sha256_before_sanitization": "d3759fb0101abcbb5da1b38400f3cf4991d4961cdf5f37e533a098050a5dfb48",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_InspectGlass_Round.uasset",
+      "sha256_before_sanitization": "77a88c1d996c00319a69b33b38f1b07835d1a633e22c1817ee55e652b1338e96",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_InspectGlass_Round_Overhead.uasset",
+      "sha256_before_sanitization": "6cde7296e2911e20cc51740b6f9353e20e6be2796e63c8ed4aa261c3076d444e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Interior_Ceiling_Soffit.uasset",
+      "sha256_before_sanitization": "3ae8dae57a2121a035991e4e6acc0c08b6fe56b671faddd954180b9addab2103",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Interior_WallPanel_Curved.uasset",
+      "sha256_before_sanitization": "1956e394754cacd4910dc426f97e715684997e5b272952b02386d6a71696e727",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Keel_BatteryArray.uasset",
+      "sha256_before_sanitization": "eaa8e7ea70cb3c6a3dbe14d8bff6017ee54d5955c6fb54b65e58f045b3e0838e",
+      "lineage": "geometry_bulk_matches_but_export_metadata_unmatched"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_LadderDeckRing.uasset",
+      "sha256_before_sanitization": "5f4ae9d0e86d7a350991a7cd6fe9c5fc6e308bac3b1e77867afda5725784c240",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Overhead_CableRack.uasset",
+      "sha256_before_sanitization": "8512842e38d3986ab130c6e90ad7558fff1c3d2797d9801b7151ff0169bc790b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Overhead_CableRack_EndCap.uasset",
+      "sha256_before_sanitization": "71f4c51a1d8afffb3f9e09cff36e8de2d2d8d450d46b765575bfb76a570865b8",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Reactor_RadMonitor.uasset",
+      "sha256_before_sanitization": "ea7feab7cb3c9b51517e9f874cd2325750d3b94e1c6409f7fd10f1d6c823feba",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Meshes/Instanced_Prototypes/SM_Alfa_Sail_DiverHoldSet.uasset",
+      "sha256_before_sanitization": "b86b09774e6a0a9ae70c73fb21a2da72e0a4041e7819d02172d93af759b28b88",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "PAL_AlfaSubMod.uasset",
+      "sha256_before_sanitization": "2d013123f7340cccd6a10f21aeec83a762c74f90c98c9faad0b6284bc8809c33",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "QA/SM_Alfa_QA_RearPIP_X257.uasset",
+      "sha256_before_sanitization": "37cba015ce3a3e9b5a50b2a40411e74ce02b6727054410c4e46e3a98fbc09056",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_AI_Header_Stencil.uasset",
+      "sha256_before_sanitization": "b6b374e0666cba59cd0d8e2b7760ef6b4f2aa8d23e94e4f2d79998a1fb3343fc",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_AI_Keycaps.uasset",
+      "sha256_before_sanitization": "cc64ea99dde4a251d9164adce8eba9d2d8e1b3f9d4fddf9fe3cdfd6515eeac42",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_AI_Pressure_Gauge.uasset",
+      "sha256_before_sanitization": "01df9034b644710a92b779a911a7e3ad189601472f34db521ef6c10df7c2f455",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_AI_Service_Stencils.uasset",
+      "sha256_before_sanitization": "73ef596e38dfa28786954e8fe1ab4332e5e4f513084d9901e54a33cd49894787",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_AI_Terminal_UI.uasset",
+      "sha256_before_sanitization": "db386e53d0cf4e8decf16e945588149a944b3fb6de572167a2024976bf6f7d1b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_AmmoKeys.uasset",
+      "sha256_before_sanitization": "eaa7fcf071959733911320affd968bbb6063f8738455cbfde184c5b5955e3b9c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_AmmoTerminal_UI.uasset",
+      "sha256_before_sanitization": "7f3bf53b405f46c3812bb9985ac5e90462b48b394198c1cf76dc23a33edb5921",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Bridge_LeftUI.uasset",
+      "sha256_before_sanitization": "5ed31279facf91f3d9aced594642ae0c5962e9a99a52c9e2637bdd0b4d3a0cc2",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Bridge_RightUI.uasset",
+      "sha256_before_sanitization": "7938e7f450739a3aea9a6152e528e94998286719743b7d01260e336111b7d243",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Bridge_WingSonar.uasset",
+      "sha256_before_sanitization": "b0150dbc809b818b1d1e5c0bc972f22bb5076fb31cb295a38e4eda178ac1364b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Bridge_WingWeapons.uasset",
+      "sha256_before_sanitization": "9d20723d27080504af5757f166280b73daf75f032cd014b642c4e2b9fd24ac55",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Comp1_AR_Panoramic.uasset",
+      "sha256_before_sanitization": "55076ff932d23a8b13511f78a4cf5cf0dd7dad9e3d817a0766d304ba53a08b97",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Comp5_Console_UI_RecoveredSlate.uasset",
+      "sha256_before_sanitization": "10a3e6d86d8f30b3defe5f9e010ce418f44669413b0251e2c7284f0828cc0387",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Comp5_Gauge_Dial_RecoveredSlate.uasset",
+      "sha256_before_sanitization": "ec3721d486f8b36979ddcf7af2bb1c0f1e52bf14678c2711dc76167070c532ec",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_InspectGlass_Etch.uasset",
+      "sha256_before_sanitization": "48970c6a6c1df578ee6f6fa7d21ace6cf6612e96e2e5fb6ec7dda0d0f12c34b4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_AcousticCeiling_BCM.uasset",
+      "sha256_before_sanitization": "8a3679978a77aa0d4b2c32821d7cc2659856c087b7ed52b72385b6dc1c1172a9",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_AcousticCeiling_BCM_VT.uasset",
+      "sha256_before_sanitization": "d253068e706afdb28912f0575fa417ddd4a18b7af24b3c5063bdb05aca9c21df",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_AcousticCeiling_PackedNRH.uasset",
+      "sha256_before_sanitization": "9f3ba06bf37bff96e153c1b0ebf418ed57a58b309f151e72654dca61059049b6",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_AcousticCeiling_PackedNRH_VT.uasset",
+      "sha256_before_sanitization": "1802b71a55ebbd2845bb2f7ce98a24dfca56482b441d82b025c6de0b585484e8",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_AcousticCeiling_PackedOAES.uasset",
+      "sha256_before_sanitization": "04907d563a7f3448b1d851122d87bca0400c14619e98a96f8318db80d1dcfaee",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_AcousticCeiling_PackedOAES_VT.uasset",
+      "sha256_before_sanitization": "7233b42c962c9497bb96bebcd13f5986996ca0eff17d48815f39cb4801fdff4f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_BatteryCap_BCM_VT.uasset",
+      "sha256_before_sanitization": "b78617b2d732b46f4b2d26550ff7b0739a10b0d9e0c472f3867cef11c41637fc",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_BatteryCap_NRH_VT.uasset",
+      "sha256_before_sanitization": "edd91f315d64ad9a434b7cf772ec0effdae06b9edbf2d919cbf8813b0cd00917",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_BatteryPaint_BCM_VT.uasset",
+      "sha256_before_sanitization": "90257862b9b9a83dd769b87efe709bb4e540008394a004b8b31a00a47387c8b1",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_BatteryPaint_NRH_VT.uasset",
+      "sha256_before_sanitization": "528589dc9b531d717d4f95b1e64f052f61c5dfc3257cbb9deab01c40e2ce026c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_KUKAStencil_BCM_VT.uasset",
+      "sha256_before_sanitization": "d519a0c376ade389464d1038f9cadd8fe10979218f6c7b24913754a701378bc1",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_KUKAStencil_NRH_VT.uasset",
+      "sha256_before_sanitization": "b11263e8692c80b8a8c6527217d5509ae73113bef5018d3875eb92ae64abd788",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_KickPlate_BCM.uasset",
+      "sha256_before_sanitization": "63f1096d70a224ff505da59cef2903e70cd0215a48c654a4440151cc009d3f6f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_KickPlate_BCM_VT.uasset",
+      "sha256_before_sanitization": "2338eef0ce62317ac069af60c05214b54e14fd558df598c5fa3fa8106ef85dd5",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_KickPlate_PackedNRH.uasset",
+      "sha256_before_sanitization": "9106c92d90d289fbcc2c9cbe68123972f2b7bc79c897b9a00c7bf3daa7ae54bf",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_KickPlate_PackedNRH_VT.uasset",
+      "sha256_before_sanitization": "f3b64ea347d0e52685ea5ba9fe4f1d7be4bf3358622e6bea7741d410f808388b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_KickPlate_PackedOAES.uasset",
+      "sha256_before_sanitization": "87c4d29c049601038ca64711d327cc73886111091730b60146c0c6a7effbf952",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_KickPlate_PackedOAES_VT.uasset",
+      "sha256_before_sanitization": "39b4dd6502724591aabe8e227b6c3b929852464c3bee3c2fb6700a4c0092a1ef",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_Seat_BCM.uasset",
+      "sha256_before_sanitization": "1c6f9fdde0a3fc46e97f55115b602440c17a0e06717e4154e82c55298ebc6963",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_Seat_BCM_VT.uasset",
+      "sha256_before_sanitization": "0e10e6ff1fa06f7a4ba70886cbcd41d20f060e6b14fdc0da399649e2ecba1b5a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_Seat_NRH.uasset",
+      "sha256_before_sanitization": "8c3c0b426e3b2b46e94e994da87e88009bf30ed8465a490abcf6c67699042aee",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_Seat_NRH_VT.uasset",
+      "sha256_before_sanitization": "9ca7c91bf6476118e02a62ac452f9d3e68a3733cb69b3628f548135f9d5022f9",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_Seat_QA_FlatNRH.uasset",
+      "sha256_before_sanitization": "05d0e763cd2cd6273f079fbaba0a78dd2107d26c91f27bcca891b5807f47c647",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Textures/T_Alfa_Original_Seat_QA_FlatNRH_VT.uasset",
+      "sha256_before_sanitization": "dab0e79a0eadcefc175011c702268bd27fa87b0f115eb1e821e432092c86a1de",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Textures/T_Alfa_OuterAnechoic_AtlasRGB_VT.uasset",
+      "sha256_before_sanitization": "b68fdd84af1f9d30403e83d3b57e32708b34d19a33a9dc7b8bcf1d86943845dd",
+      "lineage": "authored_editor_extra_or_unmatched_metadata"
+    },
+    {
+      "package": "Textures/T_Alfa_OuterAnechoic_Atlas_BCM_Bronze_VT.uasset",
+      "sha256_before_sanitization": "513f6abf6396557349700083ed6c1cf16357dff1dda6f80b7de8e2056bcb12cd",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_OuterAnechoic_Atlas_BCM_Teal_VT.uasset",
+      "sha256_before_sanitization": "53c981f160d7acaeaeeff9181b10c4b073628244cdb8ffa6d0f1c234794d83b2",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_OuterAnechoic_Atlas_BCM_VT.uasset",
+      "sha256_before_sanitization": "62158461246035094867f6b2eb935dbcf81124d356a1b9239a0075b1bd940fa0",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_OuterAnechoic_Atlas_PackedNRH_VT.uasset",
+      "sha256_before_sanitization": "3b0e6ee1f4b5cb56c9bddb5a8339233cce33c5546944f457af5c53408d3b8436",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_OuterAnechoic_Atlas_PackedOAES_VT.uasset",
+      "sha256_before_sanitization": "88237b92bb51102cd97544a9ef7df4774a2c1d1e6c0711c10faa82849ee96d33",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_OverheadPipe_Stencils.uasset",
+      "sha256_before_sanitization": "4956fbae3aae375cd343d1e922c9b07061b83793c437c6973bb6dc13a68c49a4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_P0_DoorD24_Keypad.uasset",
+      "sha256_before_sanitization": "cd57d44e54775b0fd66f241b5a5d35c4c08dbb640daf2b2acd449913e5af0196",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_P2_O2Breather_Header.uasset",
+      "sha256_before_sanitization": "f6773f37d82971db636a30555db78923e3fca9e2170249729082e21aaa2eb589",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Seat_MicroGrain.uasset",
+      "sha256_before_sanitization": "72e3ed6c3f433cd7ae63b7f419828dddc28cdc07d13de1f23e79efb5d8450d33",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_SubnauticaBattery_Wrap.uasset",
+      "sha256_before_sanitization": "3ca224a3bdac1747a73e2b50b18f9c85f1771b5a817da41c8ffe8bf43a7a2746",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Alfa_Torpedo_Wrap.uasset",
+      "sha256_before_sanitization": "91af19b76e579251880945295ec255a2971e4f48f99defb83deea86f3898bce5",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Common_Door_Keypad_BC.uasset",
+      "sha256_before_sanitization": "bf5295191e7f1154416088de06755243e9e3922696b692338a7a82a772257467",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Common_LBE_Caution_BC.uasset",
+      "sha256_before_sanitization": "20e48ed9cbeb8ea79e32045791f8f17a16b046623d62f3259e936876f0881ea7",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Common_PowerRail_Trim_BC.uasset",
+      "sha256_before_sanitization": "f5af0ade1dc5dc364378077043fdecc9d9f311a4413852a4fa7c5d725a341e4e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Common_Signage_Bilingual_AAA_BC.uasset",
+      "sha256_before_sanitization": "707919207482c5e63698bb3bb9bb5b08d8179bad7278ebf5d073535a9c0cfed8",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp1L_DiagTable_UI.uasset",
+      "sha256_before_sanitization": "84fc91fddab35fee8c0e0a79c41c50a3716fbf65aacfab18a2283fa45659a4a4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp1L_ExtCam_UI.uasset",
+      "sha256_before_sanitization": "9ed7c9e7f4b0a2fccbf58ef727c9f925566809558efb4e5ea0ca46fe9fdc7b29",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp1L_KeyLegends.uasset",
+      "sha256_before_sanitization": "5f3de9dacdc300e749dbff5e4d8e9dcc8f6ce45796f256666fec43c9b30981b8",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp1L_Paint_UI.uasset",
+      "sha256_before_sanitization": "170ef1dfcdbf3dbc4430ec9758852de89eebe63c644cc9208dd6574d88a86d10",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp1L_Stencils_Gauges.uasset",
+      "sha256_before_sanitization": "44c0364b1a2505f5258858771ce9be1fe81783ead7d160dece66a558f4906458",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp3_ButtonLegends.uasset",
+      "sha256_before_sanitization": "6c879500360b12554a19021610e310a233117c6082146d2b14100d347331ffb3",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp3_DNA_Cryo_UI.uasset",
+      "sha256_before_sanitization": "74634835df1ed5d9bc667ce13bda4f492afe8443b9f0514e78166fc61bf0d01d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp3_Fabricator_UI.uasset",
+      "sha256_before_sanitization": "698593c3df87b777db9f89bef78dddd54ede77f16c947a725696836f7bd4e71c",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp3_Sail_VLS_Stencils.uasset",
+      "sha256_before_sanitization": "fb57a613f957ad07ec45af07963821e85c104e6abb2287468fbc045f3a14fd79",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp3_Scanner_UI.uasset",
+      "sha256_before_sanitization": "0c4d7afd1aff116d82dfcbaa6b1211cc3eec6ce356328107fe78b7ab0a6a350e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp3_Upgrade8_UI.uasset",
+      "sha256_before_sanitization": "0d49548ac21ff7a75927f106a262faea6c29271b3ffc123c2e69687ed75648b0",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp4_BayIndex_BC.uasset",
+      "sha256_before_sanitization": "3a83afcc9dfcdf3a17ab7bbea45de7c7780c286a791e5aea9f0e9fb6a8b3e897",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp4_Chute_Stencils_BC.uasset",
+      "sha256_before_sanitization": "340ba40da73fbd80ed28521ea27b7f68e2531a0d61f9341287ea5f267ae5ba27",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp4_GantryStations_BC.uasset",
+      "sha256_before_sanitization": "300687e3acb9a7b234b08307b269572affd5606f70462c0f80f54c2f4c47cda3",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp4_KUKA_Stencils_BC.uasset",
+      "sha256_before_sanitization": "f9ce9ff7d2252433d193400da5a2d7f6f4d5d76bdfb3b66b1c6ae7fd2632a378",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp4_Locker_Atlas_BC.uasset",
+      "sha256_before_sanitization": "b4934406a29a90b1320cb31dfd78abf95cabc5d83970ac2695d254ce6f72f69b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp4_MasterTerm_Keycaps_BC.uasset",
+      "sha256_before_sanitization": "1a7de1c13a303cf96829ae6ae904ec97bf1ec8b5b264450944b9c92363ef2ff6",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp4_MasterTerm_UI_BC.uasset",
+      "sha256_before_sanitization": "31eb04a4b2bdf4ad0c2cf7f96b2ee67cd8a91b40ed17c4053d0be8e64d94cec4",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp4_MasterTerm_UI_E.uasset",
+      "sha256_before_sanitization": "600fcab5f82da57d24f47da97ddf1d151c129b07522d8a4fdb6a5168e1f72b00",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp5_Console_Legends_BC.uasset",
+      "sha256_before_sanitization": "511cfac86006de4598c4b6f2761ee40a63ee3acad72967f83c1e2cdd54dab519",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp5_Console_UI_BC.uasset",
+      "sha256_before_sanitization": "60f1df77a2c15e8b160b2e3f48bd7c7859b7c61ecd6f474f1d2927b9d20296a0",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp5_Console_UI_E.uasset",
+      "sha256_before_sanitization": "c9c54c15be6e933a153b428f7e239d6cf56d4caac715c574dd2a7e32108a0823",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp5_Gauge_Dial_BC.uasset",
+      "sha256_before_sanitization": "39026e78894f8fd28e80f6ccbe2c0305e8a970d623ff227076c42f23ff1050bd",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp5_Gauge_Dial_E.uasset",
+      "sha256_before_sanitization": "cc56ef4b925fce7b722a8b858770545737d56b5391ea09d42332baa7638a0c7f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp5_Reactor_Stencils_BC.uasset",
+      "sha256_before_sanitization": "c5cb9d6933357be0b013675a9a8903c8afe4f46061e0a9092ead66dc5b4161aa",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_BuildConsole_Left.uasset",
+      "sha256_before_sanitization": "42bbae882a298fa143aa2e65147fa7cdf0fd40c95ed8c26ff507b6380a57ccdb",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_BuildConsole_Right.uasset",
+      "sha256_before_sanitization": "bc74163e0e1c44865a4ff0499519ddb7a71b208cd8ba2c0bcad03948fe8f5478",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_ClampArm_Stencils.uasset",
+      "sha256_before_sanitization": "3a64cf9d327305182860c27ef0395642f773cf0d254e1df63349910767afad03",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_ConsoleKeys.uasset",
+      "sha256_before_sanitization": "3c6fb2f8b306a9352174757001fd0dd24bf0199943fbd00ab34c125060d3a54e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_DoorDecal.uasset",
+      "sha256_before_sanitization": "ef1e73be65526bad34d7867b6cbb1c5030b2c145a1b3efe71658ef613dfcd4b2",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_PressureGauge.uasset",
+      "sha256_before_sanitization": "c890547e2a251c5372f578b9ed4a7edb0b00ab28736cffbe6f20957812aca4fd",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_PumpJet_GimbalIndex.uasset",
+      "sha256_before_sanitization": "0030ae39b52d1da92c2158b0140f917634c9a760f4569b78d146b641c5d5a548",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_PumpJet_Stencils.uasset",
+      "sha256_before_sanitization": "9c26d6570829196972cc8c58a0f5887beebf3ee0a310f46120fd0d450307560f",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_Umbilical_Stencils.uasset",
+      "sha256_before_sanitization": "c12e35b70f384f3f561cf952b1a9200b79ce86945cf36ec3136d9681f6fe6ded",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Comp6_WetFloor_Roughness.uasset",
+      "sha256_before_sanitization": "893879834f1364aa5b58b75e38ba087867e27888face052fd4b99403f188c20b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/T_Ext_Stencils_Atlas.uasset",
+      "sha256_before_sanitization": "4ca8f70d7d1e9a6b7b05b9fb9ee25e221c1b6fb7332e5f7f0dbf3b99bc8189c1",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/bulkhead_stripe_albedo.uasset",
+      "sha256_before_sanitization": "1c10b8575e3b79ee3b37839854ef4ec16abf1a3552a6e47b6420b038746e191e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/bulkhead_stripe_ao.uasset",
+      "sha256_before_sanitization": "f70c1b0ddc271ace107264fe8c015cf5a48d254b0fcbb3ead20f59cd03ab0d8d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/bulkhead_stripe_normal.uasset",
+      "sha256_before_sanitization": "a0be0cfb2c0837b8ecfc067e64a60f7bb20d7e356a8efbf9c497220fa2f5bd36",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/bulkhead_stripe_roughness.uasset",
+      "sha256_before_sanitization": "4850fc9ce267fad57f90fbcc6c039b1ed7be490fe1f5dc2643f3d5ba2ba75ffe",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/ceiling_perf_albedo.uasset",
+      "sha256_before_sanitization": "5c28bb2aa4980991241fd231b52042078ae4fb925d1079be335ad2fa2076221b",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/ceiling_perf_ao.uasset",
+      "sha256_before_sanitization": "3ee753a1aa2bac92b65dff57b35adf10aba746f68038564f56b6f0952298af0a",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/ceiling_perf_normal.uasset",
+      "sha256_before_sanitization": "a8fd1c61d3a659633750ae6aa02112e7170d5421b31f8e7107302dfd0f2009f6",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/ceiling_perf_roughness.uasset",
+      "sha256_before_sanitization": "7bf13942989eb2a27134ccd685b62532c16ee00227447b4523182ba17b1617cb",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/crane_max_load_12t.uasset",
+      "sha256_before_sanitization": "988d6ea29cb204ff588e6d35c01101fd918aa422023fbb29e878c3fcb74b4404",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/extinguisher_gauge.uasset",
+      "sha256_before_sanitization": "ba0cf979d807fac9ca703d08da9b7e3bbd7d3b90d3ab9cd56279214a534ce287",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/extinguisher_label.uasset",
+      "sha256_before_sanitization": "6a8a9f6471d56d6532991b4be79c5d9af2da152acf40ebadeaed314fe77c1e40",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/nameplate_alfa705.uasset",
+      "sha256_before_sanitization": "165df8db726daf8c0fe7b9f72da6513429d133c3f01c68effec81d14f9a2f50e",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/rad_btn_cal.uasset",
+      "sha256_before_sanitization": "0b278fa4ca97c857ba91f891002f5370b57afc20b003ef95d7390bae2659e991",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/rad_btn_mute.uasset",
+      "sha256_before_sanitization": "f2fc0584c4c2bc65ce4321f795ddfa9325e23861a2b74bd202ab22a345015fba",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/rad_btn_test.uasset",
+      "sha256_before_sanitization": "913ace2a92c8cebb1673c175bbf3c9ce2a472f7826698cc9dc6257b47634c329",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/rad_mode_plate.uasset",
+      "sha256_before_sanitization": "bc5479553a141739f93c63b60dac93620e0110cb2b1ee9bee7a8511f68d91929",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/rad_monitor_ui.uasset",
+      "sha256_before_sanitization": "eed64b2538e2b6cb315b11299b3baf683dfd4eea550e0cef2ef5f54a4690f5c9",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/wall_ceramic_albedo.uasset",
+      "sha256_before_sanitization": "692f18cb0e2891300e6146d2d1346dc74e60b86a8d49190eb3d2ca6a8fb0a500",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/wall_ceramic_ao.uasset",
+      "sha256_before_sanitization": "fd79f8671dfdac45a79dc3fea05b7e02a8d4eab308a3cfc45a8052ceb81ef56d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/wall_ceramic_normal.uasset",
+      "sha256_before_sanitization": "4a64d7d1c76465437fa8ffb9201bd33b2604b7b4e5f948e044de44b5cc9de79d",
+      "lineage": "exact_match_to_final_cook"
+    },
+    {
+      "package": "Textures/wall_ceramic_roughness.uasset",
+      "sha256_before_sanitization": "ddc4e11c0705346baf7025b12fa018920df31dd7e31a30646e3e855be532c3c8",
+      "lineage": "exact_match_to_final_cook"
+    }
+  ],
+  "procedural_replacements": [
+    "Textures/F1_Alterra_FloorHex_01_AO.uasset",
+    "Textures/F1_Alterra_FloorHex_01_BaseColor.uasset",
+    "Textures/F1_Alterra_FloorHex_01_Metallic.uasset",
+    "Textures/F1_Alterra_FloorHex_01_Normal_GL.uasset",
+    "Textures/F1_Alterra_FloorHex_01_Roughness.uasset",
+    "Textures/T_Alfa_Original_BulkheadCeramic_BCM_VT.uasset",
+    "Textures/T_Alfa_Original_BulkheadCeramic_PackedNRH_VT.uasset",
+    "Textures/T_Alfa_Original_BulkheadCeramic_PackedOAES_VT.uasset",
+    "Textures/T_Alfa_Original_CurvedPanelCeramic_BCM_VT.uasset",
+    "Textures/T_Alfa_Original_CurvedPanelCeramic_PackedNRH_VT.uasset",
+    "Textures/T_Alfa_Original_CurvedPanelCeramic_PackedOAES_VT.uasset",
+    "Textures/T_Alfa_Original_FloorHex_BCM.uasset",
+    "Textures/T_Alfa_Original_FloorHex_BCM_VT.uasset",
+    "Textures/T_Alfa_Original_FloorHex_PackedNRH.uasset",
+    "Textures/T_Alfa_Original_FloorHex_PackedNRH_VT.uasset",
+    "Textures/T_Alfa_Original_FloorHex_PackedOAES.uasset",
+    "Textures/T_Alfa_Original_FloorHex_PackedOAES_VT.uasset",
+    "Textures/T_Alfa_Original_MainWall_BCM.uasset",
+    "Textures/T_Alfa_Original_MainWall_BCM_VT.uasset",
+    "Textures/T_Alfa_Original_MainWall_PackedNRH.uasset",
+    "Textures/T_Alfa_Original_MainWall_PackedNRH_VT.uasset",
+    "Textures/T_Alfa_Original_MainWall_PackedOAES.uasset",
+    "Textures/T_Alfa_Original_MainWall_PackedOAES_VT.uasset",
+    "Textures/W1_Alterra_BasePlastic_01_AO.uasset",
+    "Textures/W1_Alterra_BasePlastic_01_BaseColor.uasset",
+    "Textures/W1_Alterra_BasePlastic_01_Metallic.uasset",
+    "Textures/W3_Alterra_Trimsheet_01_Base_Normal_GL.uasset",
+    "Textures/W3_Alterra_Trimsheet_01_Roughness.uasset"
+  ]
+}

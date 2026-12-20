@@ -1,0 +1,842 @@
+[
+  {
+    "asset": "bulkhead_stripe_albedo.uasset",
+    "metadata_strings": 1,
+    "size": 660693,
+    "sha256": "097d0f9c2cfdfdfddb75d9e1844c9887a2a41c132e2d2f5b0b775e6f999309f1"
+  },
+  {
+    "asset": "bulkhead_stripe_ao.uasset",
+    "metadata_strings": 1,
+    "size": 5448,
+    "sha256": "6352bf6eecc262023a1f7b4a2c2a7ef90d2387fee64dad6470fb6f65d3155da1"
+  },
+  {
+    "asset": "bulkhead_stripe_normal.uasset",
+    "metadata_strings": 1,
+    "size": 1204077,
+    "sha256": "6d4f5e17c2c9d5ae31e83c3c5f3c63b2ad9707bd853f44bbc8801faa83701571"
+  },
+  {
+    "asset": "bulkhead_stripe_roughness.uasset",
+    "metadata_strings": 1,
+    "size": 549924,
+    "sha256": "657e6a972650211325f6be38f2ee70850c819ba604cc282a8f5807d16f0789bd"
+  },
+  {
+    "asset": "ceiling_perf_albedo.uasset",
+    "metadata_strings": 1,
+    "size": 841232,
+    "sha256": "cd663a562204304e7beb4a6cbc39ff09fd40132fb920701086172f6e38d47ab9"
+  },
+  {
+    "asset": "ceiling_perf_ao.uasset",
+    "metadata_strings": 1,
+    "size": 14490,
+    "sha256": "cef6448b7a7cd46393b2b5e22294d5022fd6a02ff511ead0ed44a24a5389224a"
+  },
+  {
+    "asset": "ceiling_perf_normal.uasset",
+    "metadata_strings": 1,
+    "size": 1631062,
+    "sha256": "4f8219d1e92a1a9b4a3ef5c5da97fa1e07d636c329038d2ae3b65c9236f39ecb"
+  },
+  {
+    "asset": "ceiling_perf_roughness.uasset",
+    "metadata_strings": 1,
+    "size": 594676,
+    "sha256": "c7b14f42bf2869942b52a3ab26fdf5e2dbcc6c28fa0608d08f1bfe55a8b6fefa"
+  },
+  {
+    "asset": "crane_max_load_12t.uasset",
+    "metadata_strings": 1,
+    "size": 5861,
+    "sha256": "651d6f82e976e0432ce95ce6c335dace6960078ecc4f8860e5e8c0b3ed4c4ae3"
+  },
+  {
+    "asset": "extinguisher_gauge.uasset",
+    "metadata_strings": 1,
+    "size": 7391,
+    "sha256": "207cbcee0f14aec1430884fcc1cd158e2872e7ac62fba8cbc2ab0189f3aed83e"
+  },
+  {
+    "asset": "extinguisher_label.uasset",
+    "metadata_strings": 1,
+    "size": 7287,
+    "sha256": "2faf74813b6f0640693c4e568ac87e97e92afb5e8c342c35c9ac1a3da1376211"
+  },
+  {
+    "asset": "F1_Alterra_FloorHex_01_AO.uasset",
+    "metadata_strings": 1,
+    "size": 5328,
+    "sha256": "e8c757fe168e96b588914116b2d427173e1b0fe53c49b9c95d0f3799c566dc18"
+  },
+  {
+    "asset": "F1_Alterra_FloorHex_01_BaseColor.uasset",
+    "metadata_strings": 1,
+    "size": 93264,
+    "sha256": "ef52d2c3901e4445b76f23071b6ae42cc6de52a52a9dc26ce6c8c78e8fbaa2ce"
+  },
+  {
+    "asset": "F1_Alterra_FloorHex_01_Metallic.uasset",
+    "metadata_strings": 1,
+    "size": 5380,
+    "sha256": "438718c5170fa34a80e8e4125747ee51be3cde48705d32db1e2825da7e9e1209"
+  },
+  {
+    "asset": "F1_Alterra_FloorHex_01_Normal_GL.uasset",
+    "metadata_strings": 1,
+    "size": 101877,
+    "sha256": "872856d2246addfde191f4ed587ea54746a4545cb1aa1da6066c7755e770747e"
+  },
+  {
+    "asset": "F1_Alterra_FloorHex_01_Roughness.uasset",
+    "metadata_strings": 1,
+    "size": 40089,
+    "sha256": "f01a9abdfd0df4da4b8f8c6cf12fe650ee3a4563e62a2bb4743866f3276b96e7"
+  },
+  {
+    "asset": "nameplate_alfa705.uasset",
+    "metadata_strings": 1,
+    "size": 167184,
+    "sha256": "856bab34cc6d5e1eeb6fdcf96d13c0fa0e15b5e27db18e69504ea4d176669d15"
+  },
+  {
+    "asset": "rad_btn_cal.uasset",
+    "metadata_strings": 1,
+    "size": 4888,
+    "sha256": "385a52dc49ba8500a2f5600a16a16ecdc185e84789c2787298cd9a3c630caa8a"
+  },
+  {
+    "asset": "rad_btn_mute.uasset",
+    "metadata_strings": 1,
+    "size": 4919,
+    "sha256": "d8650944d5d0128b36fe38ba0069502c4352107f5a071522cdb95a37723a5a70"
+  },
+  {
+    "asset": "rad_btn_test.uasset",
+    "metadata_strings": 1,
+    "size": 4918,
+    "sha256": "ed535a963a00788572c9e351e481237cfde1261657afc642512de9830acea255"
+  },
+  {
+    "asset": "rad_mode_plate.uasset",
+    "metadata_strings": 1,
+    "size": 4978,
+    "sha256": "f05f3720f441eaf4550c0882668948bd34d78948b154e878aa5d0c3edf61600b"
+  },
+  {
+    "asset": "rad_monitor_ui.uasset",
+    "metadata_strings": 1,
+    "size": 6549,
+    "sha256": "5cda9265001cfeebcd60de01bf413f653d11a73a1cbad76ced98ec44469c3fc9"
+  },
+  {
+    "asset": "T_AI_Header_Stencil.uasset",
+    "metadata_strings": 1,
+    "size": 389306,
+    "sha256": "a613cb1edf613d182f078d88e9aa39640617d49df1090be4ca9705e9f5a3b9b7"
+  },
+  {
+    "asset": "T_AI_Keycaps.uasset",
+    "metadata_strings": 1,
+    "size": 13353,
+    "sha256": "2cd9eecde8aea67bcb895ca0bbdb595c30069dd79c8bb6e9a20c20d97d52a707"
+  },
+  {
+    "asset": "T_AI_Pressure_Gauge.uasset",
+    "metadata_strings": 1,
+    "size": 55923,
+    "sha256": "b7a5c1f6f99d71e91104aab0452684f1870595bc7207f1a1fb6cdf665ed8cbf0"
+  },
+  {
+    "asset": "T_AI_Service_Stencils.uasset",
+    "metadata_strings": 1,
+    "size": 646101,
+    "sha256": "76e0c23b8e3ab1d2066e38b6ac922c012488298dd8a1c260fcb54d5c5157f76b"
+  },
+  {
+    "asset": "T_AI_Terminal_UI.uasset",
+    "metadata_strings": 1,
+    "size": 1518313,
+    "sha256": "846f3ac902fd5801c5970ab7789d956c1099ce9f31d45ea031a0c38ca428fe21"
+  },
+  {
+    "asset": "T_Alfa_AmmoKeys.uasset",
+    "metadata_strings": 1,
+    "size": 6223,
+    "sha256": "a849cc980e08db3cc6a6e7a0a1b6f3f0bcd7a3dd3be0492c4ad64b97b57d20a7"
+  },
+  {
+    "asset": "T_Alfa_AmmoTerminal_UI.uasset",
+    "metadata_strings": 1,
+    "size": 21430,
+    "sha256": "7dd54d31569151934b8b8330610ae7c2ce4a48b47e7ccc2e110d7f7f3bd1a8a5"
+  },
+  {
+    "asset": "T_Alfa_Bridge_LeftUI.uasset",
+    "metadata_strings": 1,
+    "size": 15589,
+    "sha256": "e9e83a4010281ea27a8da00499e34fabdf8bc0e16d25e1558360bb127711467c"
+  },
+  {
+    "asset": "T_Alfa_Bridge_RightUI.uasset",
+    "metadata_strings": 1,
+    "size": 21084,
+    "sha256": "a317bd79a75fb06140d2200d5bc218f792477a2a219cff05445afa5aabf8e5c0"
+  },
+  {
+    "asset": "T_Alfa_Bridge_WingSonar.uasset",
+    "metadata_strings": 1,
+    "size": 38830,
+    "sha256": "914747090b6746e205b13ce0dc161380e0a8937a8c08736657a0b453f390a5f7"
+  },
+  {
+    "asset": "T_Alfa_Bridge_WingWeapons.uasset",
+    "metadata_strings": 1,
+    "size": 14882,
+    "sha256": "24eea94af83b5ac6a50cf8f96d70b3dbf634b05ff385c86b5e60347c55ade54e"
+  },
+  {
+    "asset": "T_Alfa_Comp1_AR_Panoramic.uasset",
+    "metadata_strings": 1,
+    "size": 55835,
+    "sha256": "1d8c34481c8ffde50810a43e5e71b6b1dd23b6654edc3eebd6e4f9ac4f3b6678"
+  },
+  {
+    "asset": "T_Alfa_Comp5_Console_UI_RecoveredSlate.uasset",
+    "metadata_strings": 1,
+    "size": 13054,
+    "sha256": "9b1d377a907ac8e001b7f5eb56a3bf386081e72c37906f5ec599bdec714fda95"
+  },
+  {
+    "asset": "T_Alfa_Comp5_Gauge_Dial_RecoveredSlate.uasset",
+    "metadata_strings": 1,
+    "size": 25565,
+    "sha256": "4280da32beb6d13e28195549b1401062181c4a283862d9f979d5213fad4ab2a7"
+  },
+  {
+    "asset": "T_Alfa_InspectGlass_Etch.uasset",
+    "metadata_strings": 1,
+    "size": 6372,
+    "sha256": "ba87ba2b03003dd5182e6ce09bd6f2828a0670ec2719a6e88309e77624f177ec"
+  },
+  {
+    "asset": "T_Alfa_Original_AcousticCeiling_BCM.uasset",
+    "metadata_strings": 1,
+    "size": 1042739,
+    "sha256": "c57bd8325b6cb9942d4c630a93c123fe022741f9e2093a785e4553236add8ff8"
+  },
+  {
+    "asset": "T_Alfa_Original_AcousticCeiling_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 1042810,
+    "sha256": "e17006ad861134e835a242b9790603c78536f91ed1b00c07bd0b8fbaebc6145c"
+  },
+  {
+    "asset": "T_Alfa_Original_AcousticCeiling_PackedNRH.uasset",
+    "metadata_strings": 1,
+    "size": 2163602,
+    "sha256": "f6be8a67eecf6c4783286fa89c4692349bf4d1f5406c3f130537ad846c6ef971"
+  },
+  {
+    "asset": "T_Alfa_Original_AcousticCeiling_PackedNRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 2163673,
+    "sha256": "21aa64f69d62e733986a86afd1a045ca55a6d5ff1ea45b4c75fc3a123693855e"
+  },
+  {
+    "asset": "T_Alfa_Original_AcousticCeiling_PackedOAES.uasset",
+    "metadata_strings": 1,
+    "size": 6701,
+    "sha256": "01ec973d7d8bae31df0c2db5dcbfb6e7b1f047379edc1bac4ed722bb22d73d21"
+  },
+  {
+    "asset": "T_Alfa_Original_AcousticCeiling_PackedOAES_VT.uasset",
+    "metadata_strings": 1,
+    "size": 6772,
+    "sha256": "3d550ff8fbf272f5e22b3647f95480c770c44b506c02080406c245d595469e76"
+  },
+  {
+    "asset": "T_Alfa_Original_BatteryCap_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 24160,
+    "sha256": "1a6a4053bda63ce0e9c07c285ad3aab62169873f451cba9d915831c9075bcf76"
+  },
+  {
+    "asset": "T_Alfa_Original_BatteryCap_NRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 6820,
+    "sha256": "9472493d91ab5b834a4e73975beede37806807e38cfed9c9373c22c7c3c2742c"
+  },
+  {
+    "asset": "T_Alfa_Original_BatteryPaint_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 24178,
+    "sha256": "6ee48d149c4e8424d6f699ba2836ab701457d6757e21c64a0b540e68718e314f"
+  },
+  {
+    "asset": "T_Alfa_Original_BatteryPaint_NRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 20199,
+    "sha256": "8999c1172a73d401b872026681fb7b98869aeaca1d7532621e7b66f9d371142d"
+  },
+  {
+    "asset": "T_Alfa_Original_BulkheadCeramic_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 44895,
+    "sha256": "ba1d3ca09546dc89656b5fcdbab839699b77912ecb4c359edeff790c9f1513ca"
+  },
+  {
+    "asset": "T_Alfa_Original_BulkheadCeramic_PackedNRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 12612,
+    "sha256": "8184fcdf6aa89e516f74ad138167097fa52769a6c02baf01c085c7e958e005cf"
+  },
+  {
+    "asset": "T_Alfa_Original_BulkheadCeramic_PackedOAES_VT.uasset",
+    "metadata_strings": 1,
+    "size": 5682,
+    "sha256": "8682194977b960b8bd9cf75da31e14cb8c7edecd3aa4675228455d0956f14875"
+  },
+  {
+    "asset": "T_Alfa_Original_CurvedPanelCeramic_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 44922,
+    "sha256": "a18eb3e2cab9dfeaaef6f876d6f2705a942fcf04d16934bbd7a5ef6bff5a227f"
+  },
+  {
+    "asset": "T_Alfa_Original_CurvedPanelCeramic_PackedNRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 12639,
+    "sha256": "c159be2e677e8a1f7f395ff2f3d16468000e7b4b88f947366b32de9c6a41c700"
+  },
+  {
+    "asset": "T_Alfa_Original_CurvedPanelCeramic_PackedOAES_VT.uasset",
+    "metadata_strings": 1,
+    "size": 5709,
+    "sha256": "31098cc100cce111e4369ce10a173dec3ace6187e038acd7da88307198225503"
+  },
+  {
+    "asset": "T_Alfa_Original_FloorHex_BCM.uasset",
+    "metadata_strings": 1,
+    "size": 93657,
+    "sha256": "5acb8e12e15fd44b8cafcd1f1f89ea073f0700467d1bdff1561bfd1f33fca51f"
+  },
+  {
+    "asset": "T_Alfa_Original_FloorHex_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 93740,
+    "sha256": "b2e4f792c992f6c9ec5b798a77ed2babdb22586b659d2a9665bd1a7cc56f069b"
+  },
+  {
+    "asset": "T_Alfa_Original_FloorHex_PackedNRH.uasset",
+    "metadata_strings": 1,
+    "size": 146794,
+    "sha256": "16d41cea5f8b247db5972f4fd5b9c3cb0d175d2b25fd0e4edb9292f155031f3c"
+  },
+  {
+    "asset": "T_Alfa_Original_FloorHex_PackedNRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 146877,
+    "sha256": "b3640e2f2759292f2a35d4340a28c9d6e5e526f9ae4914321d9e1bc12b6948a1"
+  },
+  {
+    "asset": "T_Alfa_Original_FloorHex_PackedOAES.uasset",
+    "metadata_strings": 1,
+    "size": 5536,
+    "sha256": "dc56623beb12705044b6fcc78731b68ef90eeb9244b6c3a35683dc33041d58b2"
+  },
+  {
+    "asset": "T_Alfa_Original_FloorHex_PackedOAES_VT.uasset",
+    "metadata_strings": 1,
+    "size": 5619,
+    "sha256": "790ace2506d033ba621a8aa13eaeb3dd84ece239d3107d5423e2f20a36b48d40"
+  },
+  {
+    "asset": "T_Alfa_Original_KickPlate_BCM.uasset",
+    "metadata_strings": 1,
+    "size": 866227,
+    "sha256": "3debd795f295ee1e5cdad3530f50d2569fefe5d28e0534061dcba1b2c5ff10c4"
+  },
+  {
+    "asset": "T_Alfa_Original_KickPlate_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 866298,
+    "sha256": "62817440845f7b2df0b92a9c06d8f52ac424a94d9da6c4dfd7e5e1bb91b0f50d"
+  },
+  {
+    "asset": "T_Alfa_Original_KickPlate_PackedNRH.uasset",
+    "metadata_strings": 1,
+    "size": 1652508,
+    "sha256": "86780a6e6ce9db0bc7878a7a084a442b17819012f85d873ed8752b7699a7c1b4"
+  },
+  {
+    "asset": "T_Alfa_Original_KickPlate_PackedNRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 1652579,
+    "sha256": "65eaff74f87b3c719b566d984d5e248fa9422b70c6d7195098b2fd4d2cac9df3"
+  },
+  {
+    "asset": "T_Alfa_Original_KickPlate_PackedOAES.uasset",
+    "metadata_strings": 1,
+    "size": 6647,
+    "sha256": "0ca777ec0a96ecf4132ec29e209dd20fd795320d2392a36ae4d066272b6e3c05"
+  },
+  {
+    "asset": "T_Alfa_Original_KickPlate_PackedOAES_VT.uasset",
+    "metadata_strings": 1,
+    "size": 6718,
+    "sha256": "8f801666b8c8ccf65498b34a29ff121fd4d76a3d8b12eb98af9a4b4194d81f11"
+  },
+  {
+    "asset": "T_Alfa_Original_KUKAStencil_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 7656,
+    "sha256": "2ddc133e322cb7707e04b0c0b848f493f6922501caafd3fbf12d3c9ac6f3a210"
+  },
+  {
+    "asset": "T_Alfa_Original_KUKAStencil_NRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 6060,
+    "sha256": "3f37c8a8acb644c8d811758e116ca560058e8551db9adbe7e7c3220d1032d15c"
+  },
+  {
+    "asset": "T_Alfa_Original_MainWall_BCM.uasset",
+    "metadata_strings": 1,
+    "size": 44749,
+    "sha256": "98335b848bfa46bf47c6b597b5527f2b46fd22fd0c38f6e12b708422bc3f66e1"
+  },
+  {
+    "asset": "T_Alfa_Original_MainWall_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 44832,
+    "sha256": "0444d412d4a143ff2a26cca9708db76e4c2164ac40840b8c2842da3dc1d58d47"
+  },
+  {
+    "asset": "T_Alfa_Original_MainWall_PackedNRH.uasset",
+    "metadata_strings": 1,
+    "size": 12466,
+    "sha256": "398e1519b0740b6cd613c0cc24589cfd90cfa0b689aaaccb02da7a7ebcf07f47"
+  },
+  {
+    "asset": "T_Alfa_Original_MainWall_PackedNRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 12549,
+    "sha256": "116773c70c973a4ab8448d56bcfc8e5a23305f42367f68e0e94f9cb867632485"
+  },
+  {
+    "asset": "T_Alfa_Original_MainWall_PackedOAES.uasset",
+    "metadata_strings": 1,
+    "size": 5536,
+    "sha256": "dfc041b13a8afd976303fcd737e3f84c3d49d6e0b31d4ece7533af815fd125e9"
+  },
+  {
+    "asset": "T_Alfa_Original_MainWall_PackedOAES_VT.uasset",
+    "metadata_strings": 1,
+    "size": 5619,
+    "sha256": "afcb6f9db321f8d84962e47fde4ceb95010619ba9e6995e296402f6255485a51"
+  },
+  {
+    "asset": "T_Alfa_Original_Seat_BCM.uasset",
+    "metadata_strings": 1,
+    "size": 5339,
+    "sha256": "2f5cc4eb2117a763b2e1cffd6076a16f35aac926cd8d1eb06d20c253099b99fb"
+  },
+  {
+    "asset": "T_Alfa_Original_Seat_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 5428,
+    "sha256": "b22445dcfcbec8f388a218741882d011d6669d2764e53f0863b713ae92373ff8"
+  },
+  {
+    "asset": "T_Alfa_Original_Seat_NRH.uasset",
+    "metadata_strings": 1,
+    "size": 19574,
+    "sha256": "41d80f39adc9794a33369c4e3c5214c857ccedf42bbbe93d51803e1efb73a202"
+  },
+  {
+    "asset": "T_Alfa_Original_Seat_NRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 19663,
+    "sha256": "22eb6bd0dc4f68561ecdadab29a661335e6532f9df78e036c741deb49bc6e1ed"
+  },
+  {
+    "asset": "T_Alfa_Original_Seat_QA_FlatNRH.uasset",
+    "metadata_strings": 1,
+    "size": 5572,
+    "sha256": "9dbcb696cb8a5ba64eee9a584397adb4b4a99520437310ae77cef2348e29186b"
+  },
+  {
+    "asset": "T_Alfa_Original_Seat_QA_FlatNRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 5661,
+    "sha256": "27e650a773e50f81e5de9522c36ad1880b8f5846b5447d7e779856b173db14ef"
+  },
+  {
+    "asset": "T_Alfa_OuterAnechoic_AtlasRGB_VT.uasset",
+    "metadata_strings": 1,
+    "size": 2430153,
+    "sha256": "77c04d60581357195ebac5127c512b1dd2061479942425aa332f3471aabee4ec"
+  },
+  {
+    "asset": "T_Alfa_OuterAnechoic_Atlas_BCM_Bronze_VT.uasset",
+    "metadata_strings": 1,
+    "size": 2384274,
+    "sha256": "6492ea3efa2048f17ee2302446decd9fabfe3e947776af2b9d965400eb01cf4f"
+  },
+  {
+    "asset": "T_Alfa_OuterAnechoic_Atlas_BCM_Teal_VT.uasset",
+    "metadata_strings": 1,
+    "size": 2392464,
+    "sha256": "62fefb3b1d58a7c97dd9fb69b1881f4f05111b73e16c5f0ba2e6198f16fb9b10"
+  },
+  {
+    "asset": "T_Alfa_OuterAnechoic_Atlas_BCM_VT.uasset",
+    "metadata_strings": 1,
+    "size": 2430614,
+    "sha256": "fc0c1110705a2d3ecb953ec70457318b953b0705b7ce736ab6c60fab684ea4ad"
+  },
+  {
+    "asset": "T_Alfa_OuterAnechoic_Atlas_PackedNRH_VT.uasset",
+    "metadata_strings": 1,
+    "size": 3054590,
+    "sha256": "1f4638913267fe57fe36836aeeb79b1ccbd637b721e252290510606a5b29661b"
+  },
+  {
+    "asset": "T_Alfa_OuterAnechoic_Atlas_PackedOAES_VT.uasset",
+    "metadata_strings": 1,
+    "size": 5609,
+    "sha256": "f3526e9f07b79fbb4e613cc14c9c2b08f53f8741952599a7c95eee23cd1116a3"
+  },
+  {
+    "asset": "T_Alfa_OverheadPipe_Stencils.uasset",
+    "metadata_strings": 1,
+    "size": 22490,
+    "sha256": "bfcb5527d7bfc8fe5e51a853160a75263b802b200e34c083102d270ae4acc493"
+  },
+  {
+    "asset": "T_Alfa_P0_DoorD24_Keypad.uasset",
+    "metadata_strings": 1,
+    "size": 6321,
+    "sha256": "5d3a423a7fde9d3f04b86305a1e8759181b9784aff090aaef9d6389e0ecc7270"
+  },
+  {
+    "asset": "T_Alfa_P2_O2Breather_Header.uasset",
+    "metadata_strings": 1,
+    "size": 5725,
+    "sha256": "26d402dd5bafb55d908ddb407fa82576c172750bbea7bbdd1f35e37f41834e0d"
+  },
+  {
+    "asset": "T_Alfa_Seat_MicroGrain.uasset",
+    "metadata_strings": 1,
+    "size": 10328,
+    "sha256": "a745c6572c0e6810f8f728215915eb170334e40fbe44eb5a233c9ab18feb28fc"
+  },
+  {
+    "asset": "T_Alfa_SubnauticaBattery_Wrap.uasset",
+    "metadata_strings": 1,
+    "size": 23810,
+    "sha256": "d383a58eaadd4a179a21efd11328a462c366d79826e76e5de83f08530720f992"
+  },
+  {
+    "asset": "T_Alfa_Torpedo_Wrap.uasset",
+    "metadata_strings": 1,
+    "size": 13529,
+    "sha256": "733e0b04d83c2e9a3a4d4e8ff1dea95d9a7ad88cbae5c8121c31360bf2357725"
+  },
+  {
+    "asset": "T_Common_Door_Keypad_BC.uasset",
+    "metadata_strings": 1,
+    "size": 13424,
+    "sha256": "7742ddb8c91b8f302ffd232ba077119d9bf6bf99e053df75e5df9541edee1a3d"
+  },
+  {
+    "asset": "T_Common_LBE_Caution_BC.uasset",
+    "metadata_strings": 1,
+    "size": 8726,
+    "sha256": "30b0b7b4f263e13519a34b4a5c0cbf04d0b2f65817fa6ae43c634d560131d5d0"
+  },
+  {
+    "asset": "T_Common_PowerRail_Trim_BC.uasset",
+    "metadata_strings": 1,
+    "size": 7044,
+    "sha256": "20a8efc3ca734b66ca3896e73eac620317c6119267da67258b394a7912f264c7"
+  },
+  {
+    "asset": "T_Common_Signage_Bilingual_AAA_BC.uasset",
+    "metadata_strings": 1,
+    "size": 158502,
+    "sha256": "a79b56b9da16a40c982e3fbc34b7a525bf4449980a2085137fe466582004286b"
+  },
+  {
+    "asset": "T_Comp1L_DiagTable_UI.uasset",
+    "metadata_strings": 1,
+    "size": 12565,
+    "sha256": "4c7bdb44f17ff651a5ab757233451a1196d4e5c6afe2c021d166842274dc4248"
+  },
+  {
+    "asset": "T_Comp1L_ExtCam_UI.uasset",
+    "metadata_strings": 1,
+    "size": 17897,
+    "sha256": "088c0284d36e7efcb3a8382b25e892d4bf2e274d1669d9f3fa06918e845c27df"
+  },
+  {
+    "asset": "T_Comp1L_KeyLegends.uasset",
+    "metadata_strings": 1,
+    "size": 7709,
+    "sha256": "3dd3cb6cf6a383c2b72eaa70f2cba8707efe7b29f02329b9e2afea998e52bde5"
+  },
+  {
+    "asset": "T_Comp1L_Paint_UI.uasset",
+    "metadata_strings": 1,
+    "size": 8924,
+    "sha256": "21903e926baf48b95f7f604c9b112af2031ec7d6f2638066f0a6b8922351adc2"
+  },
+  {
+    "asset": "T_Comp1L_Stencils_Gauges.uasset",
+    "metadata_strings": 1,
+    "size": 11982,
+    "sha256": "177eb882a5e39937447ffad022fcf29a9be9509debce5e45ad64286d0e5ca78f"
+  },
+  {
+    "asset": "T_Comp3_ButtonLegends.uasset",
+    "metadata_strings": 1,
+    "size": 27601,
+    "sha256": "97a83578c2c2c6cebee3674112afef441073a5fcf886dfea5779973d599f07b6"
+  },
+  {
+    "asset": "T_Comp3_DNA_Cryo_UI.uasset",
+    "metadata_strings": 1,
+    "size": 1124193,
+    "sha256": "338d97717a5b103c12db5d03995878c5067cf9fe391ebb7a5096694a14421cef"
+  },
+  {
+    "asset": "T_Comp3_Fabricator_UI.uasset",
+    "metadata_strings": 1,
+    "size": 1024089,
+    "sha256": "aca0a3846cc10136b1b56675f13da4bc12870ab79c1196c7f5ef7481b7c40375"
+  },
+  {
+    "asset": "T_Comp3_Sail_VLS_Stencils.uasset",
+    "metadata_strings": 1,
+    "size": 644075,
+    "sha256": "34f1dbf7c95b8d2e1cbed5c8f322b7e9ea7e743a2dc1645edef3acd3b444db44"
+  },
+  {
+    "asset": "T_Comp3_Scanner_UI.uasset",
+    "metadata_strings": 1,
+    "size": 362646,
+    "sha256": "5e3890cb34d0802e5d589ae71ed521d3af0b460a336ab3459acebc8fb519e3c0"
+  },
+  {
+    "asset": "T_Comp3_Upgrade8_UI.uasset",
+    "metadata_strings": 1,
+    "size": 818465,
+    "sha256": "36200b4d4a702f1a04e2c59d3612703c1960910c57eb377f4ae0316329d71f80"
+  },
+  {
+    "asset": "T_Comp4_BayIndex_BC.uasset",
+    "metadata_strings": 1,
+    "size": 5584,
+    "sha256": "83844892662dbd819c840bd06dcfb4aea9f75a938cf7e1ac58a920f8a54d045a"
+  },
+  {
+    "asset": "T_Comp4_Chute_Stencils_BC.uasset",
+    "metadata_strings": 1,
+    "size": 6503,
+    "sha256": "eb9345a7836866c529b880d401d3cce1c5a51dff7a16f6dceefdbb9e9438b965"
+  },
+  {
+    "asset": "T_Comp4_GantryStations_BC.uasset",
+    "metadata_strings": 1,
+    "size": 5545,
+    "sha256": "ce26356ccf908322819afcaa387baf23da337e74a21999469fa5d0ca05855cbf"
+  },
+  {
+    "asset": "T_Comp4_KUKA_Stencils_BC.uasset",
+    "metadata_strings": 1,
+    "size": 7265,
+    "sha256": "92aac755525189d78ef6dbcd2173ef7b857d4791d09bcad5177fb2a1592a6161"
+  },
+  {
+    "asset": "T_Comp4_Locker_Atlas_BC.uasset",
+    "metadata_strings": 1,
+    "size": 134981,
+    "sha256": "c044d06c368b0840cd5b363e28c02126ac0740c301b4a6baf69392b7fe850188"
+  },
+  {
+    "asset": "T_Comp4_MasterTerm_Keycaps_BC.uasset",
+    "metadata_strings": 1,
+    "size": 5585,
+    "sha256": "355f6e81ed5be495a4f0d2f49b234fa1d9228f74943de96f576e378daa6b5c69"
+  },
+  {
+    "asset": "T_Comp4_MasterTerm_UI_BC.uasset",
+    "metadata_strings": 1,
+    "size": 14530,
+    "sha256": "51e68a5f57bb2479d8a44ec7bd1a8bec13d69548f0a37b2bc8cdd77d429c3da9"
+  },
+  {
+    "asset": "T_Comp4_MasterTerm_UI_E.uasset",
+    "metadata_strings": 1,
+    "size": 8713,
+    "sha256": "017f8cbde6fe70cce10f5b7cf0da09778cdad4f2ba2fcc767e375f4da12260ae"
+  },
+  {
+    "asset": "T_Comp5_Console_Legends_BC.uasset",
+    "metadata_strings": 1,
+    "size": 10080,
+    "sha256": "37971934906bb27bd486c28af62e9a30358a528e8c8d71dc9be36c8f0ad1bddc"
+  },
+  {
+    "asset": "T_Comp5_Console_UI_BC.uasset",
+    "metadata_strings": 1,
+    "size": 7066,
+    "sha256": "9d3edd79e7306e662491fe2f256346cfa6d0502d6d8be6b7c8c1c44395d1272e"
+  },
+  {
+    "asset": "T_Comp5_Console_UI_E.uasset",
+    "metadata_strings": 1,
+    "size": 9858,
+    "sha256": "a4861820609d7c970ac8d94e2363090a0c08c195193829a49c2b7c4cf2d7d218"
+  },
+  {
+    "asset": "T_Comp5_Gauge_Dial_BC.uasset",
+    "metadata_strings": 1,
+    "size": 25137,
+    "sha256": "2a96f8a627606e6ff78b4f4f0538b9485dcd1440af0550fa3d76d7a85bbd185d"
+  },
+  {
+    "asset": "T_Comp5_Gauge_Dial_E.uasset",
+    "metadata_strings": 1,
+    "size": 14317,
+    "sha256": "d96f364a71cb4316c8ddf1019ab041a21531a4b353dd1ead1089e2c4cf285bef"
+  },
+  {
+    "asset": "T_Comp5_Reactor_Stencils_BC.uasset",
+    "metadata_strings": 1,
+    "size": 16413,
+    "sha256": "54fc1bac63fa1b6a4f1d302a4143b89c5d7ad4f8a7fced4c25c59f6941dad3e9"
+  },
+  {
+    "asset": "T_Comp6_BuildConsole_Left.uasset",
+    "metadata_strings": 1,
+    "size": 27331,
+    "sha256": "c82482f346441df38e06b42af3e90f742c24e333367ec63e5d3e41c58fa372a7"
+  },
+  {
+    "asset": "T_Comp6_BuildConsole_Right.uasset",
+    "metadata_strings": 1,
+    "size": 15181,
+    "sha256": "13a7c3f03f34b03ab3bcb605e97feb77110e8ec75590e71a788c2d53c37930bf"
+  },
+  {
+    "asset": "T_Comp6_ClampArm_Stencils.uasset",
+    "metadata_strings": 1,
+    "size": 8509,
+    "sha256": "f1d8e282918e8f076672ec7de9f6255e93e773c981f52165bf27ae47d19ffcc3"
+  },
+  {
+    "asset": "T_Comp6_ConsoleKeys.uasset",
+    "metadata_strings": 1,
+    "size": 5894,
+    "sha256": "0131f86ace3f6359ea85da3b990bf553cf7ff09893d9fed0a658c2f4d035a6a4"
+  },
+  {
+    "asset": "T_Comp6_DoorDecal.uasset",
+    "metadata_strings": 1,
+    "size": 8838,
+    "sha256": "ca13d95b3b91455d0eb4ce3507066d99f13a58a11165dae7ba6311ded59e24bd"
+  },
+  {
+    "asset": "T_Comp6_PressureGauge.uasset",
+    "metadata_strings": 1,
+    "size": 21949,
+    "sha256": "ae8796d78e7d153f3e838e30cd3e410292fef5b48edb61bcd0e16225b85341d1"
+  },
+  {
+    "asset": "T_Comp6_PumpJet_GimbalIndex.uasset",
+    "metadata_strings": 1,
+    "size": 17018,
+    "sha256": "c2b5311320ef70aaeb7e4d7e40f088ccbd1d59582668317db973df6aa8fdb3f5"
+  },
+  {
+    "asset": "T_Comp6_PumpJet_Stencils.uasset",
+    "metadata_strings": 1,
+    "size": 8205,
+    "sha256": "0d159b9477cb171bb2b5e2fffedf5b052ce7c06a4a8e5f1041e580afe382c4e4"
+  },
+  {
+    "asset": "T_Comp6_Umbilical_Stencils.uasset",
+    "metadata_strings": 1,
+    "size": 8908,
+    "sha256": "f7388facc67d44e4aae577d06ae0198f962e3e003396fb3305acf04d7fe53551"
+  },
+  {
+    "asset": "T_Comp6_WetFloor_Roughness.uasset",
+    "metadata_strings": 1,
+    "size": 1060181,
+    "sha256": "c590276839c0aa50d0e146218eb5a2f937612c23a56b2a1892322d51d158f4a3"
+  },
+  {
+    "asset": "T_Ext_Stencils_Atlas.uasset",
+    "metadata_strings": 1,
+    "size": 54830,
+    "sha256": "8059d97ca88218d1fe62229ce19f91584815a598a1951a06617f48b6951c78c7"
+  },
+  {
+    "asset": "W1_Alterra_BasePlastic_01_AO.uasset",
+    "metadata_strings": 1,
+    "size": 5498,
+    "sha256": "f3335074a4395b12f2601d57602c49e7ae5b58a84d32b75e9b80746365215dc4"
+  },
+  {
+    "asset": "W1_Alterra_BasePlastic_01_BaseColor.uasset",
+    "metadata_strings": 1,
+    "size": 44641,
+    "sha256": "4444405b61ff4e4ab84e8007de35e7160f5dd551a2d30523c162fd35710fbc48"
+  },
+  {
+    "asset": "W1_Alterra_BasePlastic_01_Metallic.uasset",
+    "metadata_strings": 1,
+    "size": 5540,
+    "sha256": "6d795b2b74b8c9b1d957472aa4d89a86d284294f1217eaa9d2e75fafad707769"
+  },
+  {
+    "asset": "W3_Alterra_Trimsheet_01_Base_Normal_GL.uasset",
+    "metadata_strings": 1,
+    "size": 12846,
+    "sha256": "6dbdb47464dd337994ceba5c3170b0595c6c20ce4e7c4394249550a423dcbfbc"
+  },
+  {
+    "asset": "W3_Alterra_Trimsheet_01_Roughness.uasset",
+    "metadata_strings": 1,
+    "size": 32563,
+    "sha256": "3645b1becde45d37de2d56c1e3cce812e0d559e9e3fae135305e7c5de9792636"
+  },
+  {
+    "asset": "wall_ceramic_albedo.uasset",
+    "metadata_strings": 1,
+    "size": 442528,
+    "sha256": "e16987609bad439ab099509df3a1c62456af5b7c115d84698a26159ab60d91fb"
+  },
+  {
+    "asset": "wall_ceramic_ao.uasset",
+    "metadata_strings": 1,
+    "size": 7109,
+    "sha256": "936a778e91de7b5e0de08d951f33c42197af8628c3b7eac62ebc87e9c466aeb6"
+  },
+  {
+    "asset": "wall_ceramic_normal.uasset",
+    "metadata_strings": 1,
+    "size": 688830,
+    "sha256": "26163c41ac113166c8f61c5edbcc49da9556187464e62427df8333b0df48c53c"
+  },
+  {
+    "asset": "wall_ceramic_roughness.uasset",
+    "metadata_strings": 1,
+    "size": 450492,
+    "sha256": "a866e91bb9b6ca7f18261a8a5f5bf81b3566c66ba2adc465ea233eea7ea8b64d"
+  }
+]
