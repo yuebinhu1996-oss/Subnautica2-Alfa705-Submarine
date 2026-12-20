@@ -1,7 +1,7 @@
 {
   "mode": "ship",
   "file": "ALFA_705_ship_source.blend",
-  "bytes": 71449199,
+  "bytes": 71367238,
   "own_images": [
     {
       "name": "Alloy_micro_2K.png",
@@ -388,5 +388,7 @@
   "cleared_append_origins": 4056,
   "objects": 13002,
   "materials": 473,
-  "linked_libraries": 0
+  "linked_libraries": 0,
+  "sha256": "e0ff447daf2085c7cb4933ec2165ab7591cad3814e8d402e00b13f7734526130",
+  "raw_path_padding_scrubbed": true
 }

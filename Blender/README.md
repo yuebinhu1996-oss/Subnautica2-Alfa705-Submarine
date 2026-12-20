@@ -4,7 +4,7 @@ Two self-contained authoring copies for Blender 5.3.1 and newer compatible versi
 
 | File | Bytes | Active-scene objects | Packed author images | External original-game slots |
 | --- | ---: | ---: | ---: | ---: |
-| ALFA_705_ship_source.blend | 71,449,199 | 13,002 | 82 | 10 |
+| ALFA_705_ship_source.blend | 71,367,238 | 13,002 | 82 | 10 |
 | ALFA_705_projectiles_source.blend | 536,136 | 2 | 2 | 0 |
 
 The ship retains geometry, collections, mesh data, materials, UVs, armatures and original editing features of the selected ALFA source. The projectile file retains the two actual projectiles and their dependencies, and purges the orphaned ship data inherited from the source.
@@ -31,6 +31,6 @@ Ten supplied 512 x 512 original stand-in maps are stored in the relative externa
 Both copies were saved separately from the working models and reopened in Blender to check that all packed images are author-generated families, all listed external image slots are unpacked, and there are no linked libraries, embedded Text scripts, movie clips, sound assets, caches or absolute project dependency paths. They are editable art source, not a game-ready installation package and do not include game code, stock blueprint assets, native executable components or the original game files.
 
 File SHA-256:
-- ALFA_705_ship_source.blend 575c8bd52c8838a00f2f306d1f7d03b48a3adcd628bd0453aa640e33085675ce
+- ALFA_705_ship_source.blend e0ff447daf2085c7cb4933ec2165ab7591cad3814e8d402e00b13f7734526130
 - ALFA_705_projectiles_source.blend 7c6a188c55149bbd849f2293455017d29c998364390f24d0ffc988b483ed3e85
 
