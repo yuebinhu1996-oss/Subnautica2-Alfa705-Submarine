@@ -37,3 +37,16 @@ python Tools/build.py --bridge Tools/build/alfa705_focus.dll --content ./cooked
 ## 分发边界
 
 本项目不提供原厂游戏、原版提取贴图、真实玩家存档、UE4SS 加载器或 Unreal Engine 安装文件。公开美术工程使用程序化替代素材，不保证与工作室本地使用的资源逐字节相同。请自行取得引擎、游戏及加载器，并遵守各自的使用条款。
+
+## 没有旧版资源时
+
+仓库包含 [独立 UE 5.7 工程](../UEProject/README.md)，可用它构建原版替代纹理的 Windows 资源容器。须先装 PowerShell 7、UE 5.7 和 LLVM，准备新的输出目录，路径尽量只使用 ASCII 字符。
+
+~~~powershell
+$build = Join-Path $PWD "out/clean-cook"
+./UEProject/BuildTools/Cook-And-Pack.ps1 -EngineRoot "C:/Program Files/Epic Games/UE_5.7" -Output $build
+./Tools/Build-FocusBridge.ps1 -LlvmBin "C:/Program Files/LLVM/bin"
+python Tools/build.py --bridge Tools/build/alfa705_focus.dll --content "$build/candidate_chunk100"
+~~~
+
+在干净目录运行一次，核对 candidate-container-hashes.json 和输出包 SHA256SUMS。只修改 Lua 时可以复用自己上一次生成的三件容器。不要把游戏 Saved 目录放入工程或提交到版本库。

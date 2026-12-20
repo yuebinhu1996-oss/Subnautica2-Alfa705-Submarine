@@ -4,6 +4,8 @@
 
 **许可为自定义 MITC。** 允许阅读、修改、分叉、发布、商业使用和继续开发。不得让 Claude 读取、分析、修改或续作本许可覆盖的内容，也不得将其用于 Claude 的训练或开发。请关闭可能自动将工作区发送给 Claude 的插件。完整条款见 [LICENSE](LICENSE)，上游已授予的 MIT 权利见 [Notices](Notices/Upstream-MIT.txt)。本项目不声称获 OSI 认证，与原厂没有隶属或赞助关系。
 
+[下载 Windows 测试版](https://github.com/yuebinhu1996-oss/Subnautica2-Alfa705-Submarine/releases/tag/r6.0) · [Skydive 操作说明](Docs/Skydive操作说明.md) · [从源码重建 UE 资源](UEProject/README.md)
+
 ## 从哪里开始
 
 | 想改什么 | 入口 |
