@@ -1,0 +1,21 @@
+{
+  "mode": "projectiles",
+  "file": "ALFA_705_projectiles_source.blend",
+  "bytes": 536136,
+  "own_images": [
+    {
+      "name": "ServiceAtlas_4K.png",
+      "packed_bytes": 241084
+    },
+    {
+      "name": "T_Alfa_Torpedo_Wrap.png",
+      "packed_bytes": 27806
+    }
+  ],
+  "external_texture_slots": [],
+  "cleared_private_properties": 0,
+  "cleared_append_origins": 12,
+  "objects": 2,
+  "materials": 16,
+  "linked_libraries": 0
+}

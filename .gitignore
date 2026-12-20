@@ -1,0 +1,15 @@
+*.blend[0-9]*
+*.dmp
+*.log
+*.sav
+*.dll
+*.exe
+*.key
+.env*
+__pycache__/
+Tools/build/
+out/
+Saved/
+Intermediate/
+Binaries/
+DerivedDataCache/

@@ -1,0 +1,42 @@
+MITC — ALFA community source license, version 1.0
+Copyright (c) 2026 ALFA-705 Subnautica 2 contributors
+
+This is a custom source-available license. It is not the MIT License and is
+not presented as an OSI-approved license.
+
+For the original contributions to which this license applies, including
+source code, scripts, documentation, editable models, textures and art
+files (the "Materials"), permission is hereby granted, free of charge, to
+any person obtaining a copy of the Materials to use, copy, modify, merge,
+publish, distribute, sublicense, sell, maintain and continue development of
+the Materials, including for commercial purposes, subject to these conditions:
+
+1. Include the above copyright notice, this permission notice, the Claude
+   restriction and the disclaimer below in all copies or substantial
+   portions of the Materials. Sublicenses must retain these conditions
+   for the Materials.
+
+2. Claude restriction. "Claude" means the Claude family of AI models
+   provided by Anthropic, including versions accessed through its website,
+   APIs, Claude Code, third-party services, integrations, or agents.
+   No permission is granted to use Claude to access, read, analyze, edit,
+   modify, generate changes to, maintain, port, or continue development of
+   the Materials. Do not supply the Materials to Claude, directly or
+   indirectly, or use them to train, fine-tune, or otherwise develop a
+   Claude model. This condition applies to the Materials in source or
+   converted form, including substantial portions in derivative works.
+   It does not restrict unrelated work or the use of other tools.
+
+3. This license applies only to rights the contributors can grant. It
+   does not replace prior grants, including the upstream MIT License,
+   or relicense third-party works. See Notices/Upstream-MIT.txt.
+   Game trademarks, the game itself and third-party development software
+   remain the property of their respective owners.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE MATERIALS OR THE USE OR OTHER
+DEALINGS IN THE MATERIALS.

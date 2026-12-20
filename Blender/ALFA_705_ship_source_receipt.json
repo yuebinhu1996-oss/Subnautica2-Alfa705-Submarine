@@ -1,0 +1,392 @@
+{
+  "mode": "ship",
+  "file": "ALFA_705_ship_source.blend",
+  "bytes": 71449199,
+  "own_images": [
+    {
+      "name": "Alloy_micro_2K.png",
+      "packed_bytes": 3367051
+    },
+    {
+      "name": "bulkhead_stripe_albedo.png",
+      "packed_bytes": 708785
+    },
+    {
+      "name": "bulkhead_stripe_ao.png",
+      "packed_bytes": 3341
+    },
+    {
+      "name": "bulkhead_stripe_normal.png",
+      "packed_bytes": 1196736
+    },
+    {
+      "name": "bulkhead_stripe_roughness.png",
+      "packed_bytes": 556233
+    },
+    {
+      "name": "ceiling_perf_albedo.png",
+      "packed_bytes": 949259
+    },
+    {
+      "name": "ceiling_perf_ao.png",
+      "packed_bytes": 12493
+    },
+    {
+      "name": "ceiling_perf_normal.png",
+      "packed_bytes": 1546922
+    },
+    {
+      "name": "ceiling_perf_roughness.png",
+      "packed_bytes": 574339
+    },
+    {
+      "name": "Ceramic_micro_2K.png",
+      "packed_bytes": 3659261
+    },
+    {
+      "name": "crane_max_load_12t.png",
+      "packed_bytes": 4338
+    },
+    {
+      "name": "extinguisher_gauge.png",
+      "packed_bytes": 2378
+    },
+    {
+      "name": "extinguisher_label.png",
+      "packed_bytes": 4796
+    },
+    {
+      "name": "nameplate_alfa705.png",
+      "packed_bytes": 136618
+    },
+    {
+      "name": "rad_btn_cal.png",
+      "packed_bytes": 374
+    },
+    {
+      "name": "rad_btn_mute.png",
+      "packed_bytes": 388
+    },
+    {
+      "name": "rad_btn_test.png",
+      "packed_bytes": 376
+    },
+    {
+      "name": "rad_mode_plate.png",
+      "packed_bytes": 392
+    },
+    {
+      "name": "rad_monitor_ui.png",
+      "packed_bytes": 2972
+    },
+    {
+      "name": "ServiceAtlas_4K.png",
+      "packed_bytes": 241084
+    },
+    {
+      "name": "T_AI_Header_Stencil",
+      "packed_bytes": 451274
+    },
+    {
+      "name": "T_AI_Keycaps",
+      "packed_bytes": 11984
+    },
+    {
+      "name": "T_AI_Pressure_Gauge",
+      "packed_bytes": 67494
+    },
+    {
+      "name": "T_AI_Service_Stencils",
+      "packed_bytes": 751789
+    },
+    {
+      "name": "T_AI_Terminal_UI",
+      "packed_bytes": 2039976
+    },
+    {
+      "name": "T_Alfa_AmmoKeys.png",
+      "packed_bytes": 5016
+    },
+    {
+      "name": "T_Alfa_AmmoTerminal_UI.png",
+      "packed_bytes": 44266
+    },
+    {
+      "name": "T_Alfa_Bridge_LeftUI.png",
+      "packed_bytes": 23524
+    },
+    {
+      "name": "T_Alfa_Bridge_RightUI.png",
+      "packed_bytes": 23123
+    },
+    {
+      "name": "T_Alfa_Bridge_WingSonar.png",
+      "packed_bytes": 33691
+    },
+    {
+      "name": "T_Alfa_Bridge_WingWeapons.png",
+      "packed_bytes": 16750
+    },
+    {
+      "name": "T_Alfa_InspectGlass_Etch.png",
+      "packed_bytes": 11844
+    },
+    {
+      "name": "T_Alfa_OverheadPipe_Stencils.png",
+      "packed_bytes": 58839
+    },
+    {
+      "name": "T_Alfa_P0_DoorD24_Keypad",
+      "packed_bytes": 4621
+    },
+    {
+      "name": "T_Alfa_P2_O2Breather_Header",
+      "packed_bytes": 2474
+    },
+    {
+      "name": "T_Alfa_Seat_MicroGrain.png",
+      "packed_bytes": 6087
+    },
+    {
+      "name": "T_Alfa_SubnauticaBattery_Wrap.png",
+      "packed_bytes": 45477
+    },
+    {
+      "name": "T_Alfa_Torpedo_Wrap.png",
+      "packed_bytes": 27806
+    },
+    {
+      "name": "T_Common_Door_Keypad_BC.png",
+      "packed_bytes": 16489
+    },
+    {
+      "name": "T_Common_LBE_Caution_BC.png",
+      "packed_bytes": 12994
+    },
+    {
+      "name": "T_Common_PowerRail_Trim_BC.png",
+      "packed_bytes": 10641
+    },
+    {
+      "name": "T_Common_Signage_Bilingual_AAA_BC.png",
+      "packed_bytes": 260675
+    },
+    {
+      "name": "T_Comp1L_DiagTable_UI.png",
+      "packed_bytes": 22712
+    },
+    {
+      "name": "T_Comp1L_ExtCam_UI.png",
+      "packed_bytes": 16817
+    },
+    {
+      "name": "T_Comp1L_KeyLegends.png",
+      "packed_bytes": 6677
+    },
+    {
+      "name": "T_Comp1L_Paint_UI.png",
+      "packed_bytes": 17941
+    },
+    {
+      "name": "T_Comp1L_Stencils_Gauges.png",
+      "packed_bytes": 11158
+    },
+    {
+      "name": "T_Comp3_ButtonLegends",
+      "packed_bytes": 31668
+    },
+    {
+      "name": "T_Comp3_DNA_Cryo_UI",
+      "packed_bytes": 1398300
+    },
+    {
+      "name": "T_Comp3_Fabricator_UI",
+      "packed_bytes": 1380402
+    },
+    {
+      "name": "T_Comp3_Sail_VLS_Stencils",
+      "packed_bytes": 750176
+    },
+    {
+      "name": "T_Comp3_Scanner_UI",
+      "packed_bytes": 2118054
+    },
+    {
+      "name": "T_Comp3_Upgrade8_UI",
+      "packed_bytes": 1019341
+    },
+    {
+      "name": "T_Comp4_BayIndex_BC.png",
+      "packed_bytes": 3331
+    },
+    {
+      "name": "T_Comp4_Chute_Stencils_BC.png",
+      "packed_bytes": 6333
+    },
+    {
+      "name": "T_Comp4_GantryStations_BC.png",
+      "packed_bytes": 3032
+    },
+    {
+      "name": "T_Comp4_KUKA_Stencils_BC.png",
+      "packed_bytes": 11168
+    },
+    {
+      "name": "T_Comp4_Locker_Atlas_BC.png",
+      "packed_bytes": 246320
+    },
+    {
+      "name": "T_Comp4_MasterTerm_Keycaps_BC.png",
+      "packed_bytes": 2495
+    },
+    {
+      "name": "T_Comp4_MasterTerm_UI_BC.png",
+      "packed_bytes": 49361
+    },
+    {
+      "name": "T_Comp4_MasterTerm_UI_E.png",
+      "packed_bytes": 43654
+    },
+    {
+      "name": "T_Comp5_Console_Legends_BC.png",
+      "packed_bytes": 13827
+    },
+    {
+      "name": "T_Comp5_Console_UI_BC.png",
+      "packed_bytes": 13398
+    },
+    {
+      "name": "T_Comp5_Console_UI_E.png",
+      "packed_bytes": 17334
+    },
+    {
+      "name": "T_Comp5_Gauge_Dial_BC.png",
+      "packed_bytes": 37616
+    },
+    {
+      "name": "T_Comp5_Gauge_Dial_E.png",
+      "packed_bytes": 24412
+    },
+    {
+      "name": "T_Comp5_Reactor_Stencils_BC.png",
+      "packed_bytes": 28113
+    },
+    {
+      "name": "T_Comp6_BuildConsole_Left.png",
+      "packed_bytes": 54041
+    },
+    {
+      "name": "T_Comp6_BuildConsole_Right.png",
+      "packed_bytes": 36892
+    },
+    {
+      "name": "T_Comp6_ClampArm_Stencils.png",
+      "packed_bytes": 16615
+    },
+    {
+      "name": "T_Comp6_ConsoleKeys.png",
+      "packed_bytes": 4874
+    },
+    {
+      "name": "T_Comp6_DoorDecal.png",
+      "packed_bytes": 25279
+    },
+    {
+      "name": "T_Comp6_PressureGauge.png",
+      "packed_bytes": 45533
+    },
+    {
+      "name": "T_Comp6_PumpJet_GimbalIndex.png",
+      "packed_bytes": 34585
+    },
+    {
+      "name": "T_Comp6_Umbilical_Stencils.png",
+      "packed_bytes": 14956
+    },
+    {
+      "name": "T_Comp6_WetFloor_Roughness.png",
+      "packed_bytes": 1307576
+    },
+    {
+      "name": "T_Ext_Stencils_Atlas",
+      "packed_bytes": 69066
+    },
+    {
+      "name": "wall_ceramic_albedo.png",
+      "packed_bytes": 447339
+    },
+    {
+      "name": "wall_ceramic_ao.png",
+      "packed_bytes": 5091
+    },
+    {
+      "name": "wall_ceramic_normal.png",
+      "packed_bytes": 593742
+    },
+    {
+      "name": "wall_ceramic_roughness.png",
+      "packed_bytes": 428946
+    },
+    {
+      "name": "Weave_micro_2K.png",
+      "packed_bytes": 3174937
+    }
+  ],
+  "external_texture_slots": [
+    {
+      "name": "F1_Alterra_FloorHex_01_AO.png",
+      "relative_required_file": "//external_game_textures/floors/F1_Alterra_FloorHex_01/F1_Alterra_FloorHex_01_AO.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_BaseColor.png",
+      "relative_required_file": "//external_game_textures/floors/F1_Alterra_FloorHex_01/F1_Alterra_FloorHex_01_BaseColor.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Metallic.png",
+      "relative_required_file": "//external_game_textures/floors/F1_Alterra_FloorHex_01/F1_Alterra_FloorHex_01_Metallic.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Normal_GL.png",
+      "relative_required_file": "//external_game_textures/floors/F1_Alterra_FloorHex_01/F1_Alterra_FloorHex_01_Normal_GL.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "F1_Alterra_FloorHex_01_Roughness.png",
+      "relative_required_file": "//external_game_textures/floors/F1_Alterra_FloorHex_01/F1_Alterra_FloorHex_01_Roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_AO.png",
+      "relative_required_file": "//external_game_textures/walls/W1_Alterra_BasePlastic_01/W1_Alterra_BasePlastic_01_AO.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_BaseColor.png",
+      "relative_required_file": "//external_game_textures/walls/W1_Alterra_BasePlastic_01/W1_Alterra_BasePlastic_01_BaseColor.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "W1_Alterra_BasePlastic_01_Metallic.png",
+      "relative_required_file": "//external_game_textures/walls/W1_Alterra_BasePlastic_01/W1_Alterra_BasePlastic_01_Metallic.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "W3_Alterra_Trimsheet_01_Base_Normal_GL.png",
+      "relative_required_file": "//external_game_textures/walls/W3_Alterra_Trimsheet_01_Base/W3_Alterra_Trimsheet_01_Base_Normal_GL.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "W3_Alterra_Trimsheet_01_Roughness.png",
+      "relative_required_file": "//external_game_textures/walls/W3_Alterra_Trimsheet_01/W3_Alterra_Trimsheet_01_Roughness.png",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "cleared_private_properties": 0,
+  "cleared_append_origins": 4056,
+  "objects": 13002,
+  "materials": 473,
+  "linked_libraries": 0
+}
